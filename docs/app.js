@@ -7,10 +7,10 @@ const $=i=>document.getElementById(i),view=$('view');
 const esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
 const plain=s=>s.toLowerCase().replace(/\([^)]*\)/g,' ').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/['’]/g,'').replace(/[^a-z0-9]+/g,' ').trim();
 const norm=s=>plain(s).replace(/^(el|la|los|las|un|una|the|a|an|to) (?=.)/,'');
-const CARD0=(await(await fetch('cards.txt')).text()).trim().split('\n').map(l=>{const[es,en,alt,tag,s,t,note]=l.split('|');return{id:norm(es).replace(/ /g,'-'),es,en,alt:alt?alt.split(';'):[],tag,s,t,note}});
+const CARD0=(await(await fetch('cards.txt')).text()).trim().split('\n').map(l=>{const[es,en,alt,tag,s,t,note,say='']=l.split('|');return{id:norm(es).replace(/ /g,'-'),es,en,alt:alt?alt.split(';'):[],tag,s,t,note,say}});
 // F: a native speaker's checks and corrections, shared by everyone who uses the page
 let F={cards:{}},CARDS=[],byId={};
-const fixed=c=>{const f=F.cards[c.id]||{},x={...c};for(const k of['es','en','s','t','note'])if(typeof f[k]==='string')x[k]=f[k];return x};
+const fixed=c=>{const f=F.cards[c.id]||{},x={...c};for(const k of['es','en','say','s','t','note'])if(typeof f[k]==='string')x[k]=f[k];return x};
 function deck(){CARDS=CARD0.filter(c=>!F.cards[c.id]?.out).map(c=>{const x=fixed(c);return{...x,en:x.en.split(';').map(v=>v.trim()).filter(Boolean)}});byId=Object.fromEntries(CARDS.map(c=>[c.id,c]))}
 deck();
 const meaning=c=>c.en.slice(0,3).join(', ');
@@ -61,6 +61,7 @@ function answer(ok){touched=true;
 }
 function check(){const v=$('ans').value;if(!v.trim())return;typed=v;
   const list=spanish()?[cur.es,...cur.alt]:cur.en;answer(list.some(a=>norm(a)===norm(v)))}
+const sound=c=>c.say?`<p class="sound">${esc(c.say)}</p>`:'';
 const sentence=c=>`<div class="sent"><p lang="es-AR">${esc(c.s)}</p><p>${esc(c.t)}</p></div>${c.note?`<p class="note">${esc(c.note)}</p>`:''}`;
 
 function practice(){
@@ -70,15 +71,15 @@ function practice(){
       if(!newLeft())save({opt:{extra:S.opt.extra+5}});build()};
     if($('b-back'))$('b-back').onclick=build;return}
   const c=cur,p=P(c.id),n=free?goal():p?.s||0;
-  if(phase==='meet'){view.innerHTML=`<div id="card">${sun(0)}<p class="word" lang="es-AR">${esc(c.es)}</p><p class="tag">New word. ${TAGS[c.tag]}</p><p class="ans">${esc(meaning(c))}</p>${sentence(c)}<button class="main" id="b-met">Got it, quiz me</button></div>`;
+  if(phase==='meet'){view.innerHTML=`<div id="card">${sun(0)}<p class="word" lang="es-AR">${esc(c.es)}</p>${sound(c)}<p class="tag">New word. ${TAGS[c.tag]}</p><p class="ans">${esc(meaning(c))}</p>${sentence(c)}<button class="main" id="b-met">Got it, quiz me</button></div>`;
     $('b-met').onclick=()=>{const t=today();save({cards:{[c.id]:{s:0,g:0,a:t,d:t,m:null,r:null}}});queue.splice(Math.min(3,queue.length),0,c.id);step()};return}
   const es=phase==='told'&&before.s!=null?before.s>=TYPE_SPANISH_FROM:spanish(),q=es?meaning(c):c.es,a=es?c.es:meaning(c);
-  const head=`${sun(n)}<p class="word"${es?'':' lang="es-AR"'}>${esc(q)}</p><p class="tag">${TAGS[c.tag]}. ${es?'Say it in Spanish':'What does it mean?'}</p>`;
+  const head=`${sun(n)}<p class="word"${es?'':' lang="es-AR"'}>${esc(q)}</p>${es?'':sound(c)}<p class="tag">${TAGS[c.tag]}. ${es?'Say it in Spanish':'What does it mean?'}</p>`;
   if(phase==='ask'){const self=opt().answer==='self';
     view.innerHTML=`<div id="card">${head}${self?'<button class="main" id="b-show">Show answer</button>':`<form id="f"><input type="text" id="ans" aria-label="${es?'Your answer in Spanish':'Your answer in English'}" placeholder="${es?'In Spanish':'In English'}" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="done"><button class="main">Check</button></form><button class="link" id="b-skip">I don't know</button>`}</div>`;
     if(self)$('b-show').onclick=()=>{phase='shown';draw()};
     else{$('ans').value=typed;$('ans').focus({preventScroll:true});$('f').onsubmit=e=>{e.preventDefault();check()};$('b-skip').onclick=()=>{typed='';$('ans').value='';answer(false)}}return}
-  const tail=`<p class="ans"${es?' lang="es-AR"':''}>${esc(a)}</p>${sentence(c)}`;
+  const tail=`<p class="ans"${es?' lang="es-AR"':''}>${esc(a)}</p>${es?sound(c):''}${sentence(c)}`;
   if(phase==='shown'){view.innerHTML=`<div id="card">${head}${tail}<div class="row"><button id="b-no">I missed it</button><button class="main" id="b-yes">I knew it</button></div></div>`;
     $('b-no').onclick=()=>{answer(false);step()};$('b-yes').onclick=()=>{answer(true);step()};return}
   const again=before.m===today()&&opt().count==='daily';
@@ -96,12 +97,12 @@ function words(){
   list()}
 function list(){const f=plain(find),t=today();
   const rows=CARDS.filter(c=>{const p=P(c.id),k=!p?'new':p.r!=null?'done':'learn';return(filter==='all'||filter===k)&&(!f||plain(c.es+' '+c.en.join(' ')).includes(f))});
-  $('list').innerHTML=rows.map(c=>{const p=P(c.id);return`<li><div><b lang="es-AR">${esc(c.es)}</b> ${esc(meaning(c))}<small>${TAGS[c.tag]}. ${!p?'Not started':p.r!=null?'Completed':`${p.s} of ${goal()} correct, ${p.d<=t?'due today':`due in ${p.d-t} day${p.d-t>1?'s':''}`}`}</small></div>${p?.r!=null?`<button data-id="${c.id}">Practice again</button>`:''}</li>`}).join('')||`<li>${filter==='done'&&!find?`No completed words yet. A word moves here after ${goal()} correct answers.`:'No words match.'}</li>`;
+  $('list').innerHTML=rows.map(c=>{const p=P(c.id);return`<li><div><b lang="es-AR">${esc(c.es)}</b> ${esc(meaning(c))}${c.say?`<small class="sound">${esc(c.say)}</small>`:''}<small>${TAGS[c.tag]}. ${!p?'Not started':p.r!=null?'Completed':`${p.s} of ${goal()} correct, ${p.d<=t?'due today':`due in ${p.d-t} day${p.d-t>1?'s':''}`}`}</small></div>${p?.r!=null?`<button data-id="${c.id}">Practice again</button>`:''}</li>`}).join('')||`<li>${filter==='done'&&!find?`No completed words yet. A word moves here after ${goal()} correct answers.`:'No words match.'}</li>`;
   $('list').querySelectorAll('button').forEach(b=>b.onclick=()=>{save({cards:{[b.dataset.id]:{...P(b.dataset.id),s:0,g:0,r:null,d:t,m:null}}});words()})}
 
 let ci=0;
 function nextUnchecked(i){for(let k=1;k<=CARD0.length;k++){const j=(i+k)%CARD0.length;if(!F.cards[CARD0[j].id])return j}return -1}
-const FIELDS=[['es','Word in Spanish'],['en','Meaning in English. Put ; between other accepted answers'],['s','Example sentence'],['t','Sentence in English'],['note','Note (optional)']];
+const FIELDS=[['es','Word in Spanish'],['say','How it sounds, for an English speaker. Capitals mark the stress'],['en','Meaning in English. Put ; between other accepted answers'],['s','Example sentence'],['t','Sentence in English'],['note','Note (optional)']];
 function check1(){const n=CARD0.filter(c=>F.cards[c.id]).length;
   if(ci<0){view.innerHTML=`<div><h2>Every card is checked</h2><p>Thank you. ¡Gracias!</p><div class="row" style="justify-content:flex-start"><button class="main" id="c-words">Back to words</button><button id="c-first">Look through them again</button></div></div>`;
     $('c-words').onclick=()=>go('words');$('c-first').onclick=()=>{ci=0;draw()};return}
@@ -113,7 +114,7 @@ function check1(){const n=CARD0.filter(c=>F.cards[c.id]).length;
   $('c-prev').onclick=()=>{ci=(ci+CARD0.length-1)%CARD0.length;draw()};$('c-skip').onclick=()=>{ci=(ci+1)%CARD0.length;draw()}}
 
 function options(){const o=opt(),sel=(id,l,v,h)=>`<label for="${id}">${l}</label><select id="${id}">${v.map(([a,b])=>`<option value="${a}"${String(o[id])===String(a)?' selected':''}>${b}</option>`).join('')}</select><p class="help">${h}</p>`;
-  view.innerHTML=`<div><h2>Options</h2>${sel('perDay','New words each day',[3,5,10,15,20].map(n=>[n,n]),'Each word comes back at least ten times, so ten new words a day grows to about 100 reviews a day.')}${sel('goal','Correct answers needed to complete a word',[5,8,10,15].map(n=>[n,n]),'These add up over time. They do not need to be back to back.')}${sel('count','How correct answers count',[['daily','Once a day, spread out'],['each','Every time I get it right']],'Spread out takes about six months per word and helps you remember for longer.')}${sel('miss','After a wrong answer',[['keep','Keep my total, show it sooner'],['zero','Start again from zero']],'Either way, you see the word again the same day.')}${sel('answer','How you answer',[['typed','Type it'],['self','Mark myself']],'Missing accents are fine when you type.')}<p class="help" style="margin-top:28px">Claude wrote these ${CARD0.length} cards. ${CARD0.filter(c=>F.cards[c.id]).length} have been checked by a native speaker.</p></div>`;
+  view.innerHTML=`<div><h2>Options</h2>${sel('perDay','New words each day',[3,5,10,15,20].map(n=>[n,n]),'Each word comes back at least ten times, so ten new words a day grows to about 100 reviews a day.')}${sel('goal','Correct answers needed to complete a word',[5,8,10,15].map(n=>[n,n]),'These add up over time. They do not need to be back to back.')}${sel('count','How correct answers count',[['daily','Once a day, spread out'],['each','Every time I get it right']],'Spread out takes about six months per word and helps you remember for longer.')}${sel('miss','After a wrong answer',[['keep','Keep my total, show it sooner'],['zero','Start again from zero']],'Either way, you see the word again the same day.')}${sel('answer','How you answer',[['typed','Type it'],['self','Mark myself']],'Missing accents are fine when you type.')}<h2 style="margin-top:36px">How to read the sounds</h2><p>Say the part in CAPITALS loudest: "ah-SHEHR" for "ayer". The spellings follow Buenos Aires speech.</p><ul>${[['sh','for "ll" and "y", as in "calle" and "ya"'],['rr','a rolled r'],['r','a quick tap, close to the "tt" in "butter"'],['h','for "j", a little stronger than in English'],['b','for both "b" and "v", softer in the middle of a word'],['ow','as in "cow"']].map(([a,b])=>`<li><div><b>${a}</b> ${b}</div></li>`).join('')}</ul><p class="help" style="margin-top:28px">Claude wrote these ${CARD0.length} cards. ${CARD0.filter(c=>F.cards[c.id]).length} have been checked by a native speaker.</p></div>`;
   for(const id of['perDay','goal','count','miss','answer'])$(id).onchange=e=>{save({opt:{[id]:id==='perDay'||id==='goal'?+e.target.value:e.target.value}});queue=[];cur=null}
   account()}
 
@@ -168,7 +169,7 @@ function bring(text){let j;try{j=JSON.parse(text)}catch{}
   const num=v=>v==null||Number.isInteger(v),cards={},fx={};let n=0;
   for(const c of CARD0){const p=j.S?.cards?.[c.id],h=P(c.id),f=j.F?.cards?.[c.id];
     if(p&&Number.isInteger(p.s)&&p.s>=0&&Number.isInteger(p.a)&&['g','d','m','r','l'].every(k=>num(p[k]))&&(p.d!=null||p.r!=null)&&(!h||p.s>h.s)){cards[c.id]={s:p.s,g:p.g??p.s,a:p.a,d:p.d??null,m:p.m??null,r:p.r??null,l:p.l??null};n++}
-    if(f&&!F.cards[c.id]){const v={ok:true,out:f.out===true};for(const k of['es','en','s','t','note'])v[k]=typeof f[k]==='string'?f[k].slice(0,500):null;fx[c.id]=v}}
+    if(f&&!F.cards[c.id]){const v={ok:true,out:f.out===true};for(const k of['es','en','say','s','t','note'])v[k]=typeof f[k]==='string'?f[k].slice(0,500):null;fx[c.id]=v}}
   if(n)save({cards});if(Object.keys(fx).length){fixes.save({cards:fx});deck()}
   stats();queue=[];cur=null;return{ok:true,msg:n?`Brought over ${words1(n)}.`:'Everything was already here.'}}
 

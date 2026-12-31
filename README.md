@@ -3,7 +3,7 @@
 A static site: `docs/` is everything that gets served (GitHub Pages: main branch, /docs folder). `app.js`, `style.css` and `cards.txt` are edited by hand.
 
 - `docs/config.js`: Firebase web config. Not secret; `firestore.rules` protects the data.
-- `docs/cards.txt`: one card a line: Spanish|English;alternatives|Spanish alternatives|c/a/s/r tag|sentence|translation|note. Don't rename a card's Spanish word: saved progress is keyed on it.
+- `docs/cards.txt`: one card a line: Spanish|English;alternatives|Spanish alternatives|c/a/s/r tag|sentence|translation|note|how it sounds (Buenos Aires, capitals for stress). Don't rename a card's Spanish word: saved progress is keyed on it.
 - `firestore.rules`: paste into the Firebase console, Firestore > Rules, after any change.
 - `docs/cloud.js`: built from `dev/cloud-src.js` with firebase 13.5.1:
   `npx esbuild cloud-src.js --bundle --minify --format=esm --external:./config.js --outfile=cloud.js`

@@ -21,6 +21,8 @@ footer{padding-block:14px;font-size:15px}
 .sun{width:min(190px,44vw);height:auto;display:block}
 .word{font-size:clamp(34px,8vw,50px);line-height:1.08;font-weight:700;margin:10px 0 4px;overflow-wrap:anywhere}
 .count{font-size:15px;font-weight:600;margin:2px 0 0}
+.sound{font-size:19px;font-weight:500;color:var(--soft);margin:0 0 4px}
+li small.sound{font-size:16px}
 .tag{font-size:15px;color:var(--soft);margin:0 0 14px}
 form button{flex:none}
 form{display:flex;gap:8px;width:100%;max-width:440px}
