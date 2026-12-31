@@ -9,5 +9,5 @@ A static site: `docs/` is everything that gets served (GitHub Pages: main branch
   `npx esbuild cloud-src.js --bundle --minify --format=esm --external:./config.js --outfile=cloud.js`
 - `dev/`: rules checks and a two-person browser test against the Firebase emulators. The scripts assume a scratch folder (`/tmp/fb`) with the site copied to `www` and an emulator config.
 
-The first person to sign in becomes the manager and gets the invite link. Data: `config/owner`, `config/invite`, `people/{uid}`, `progress/{uid}` (private), `deck/fixes` (shared card corrections).
+The first person to sign in becomes the manager and gets the invite link. Data: `config/owner`, `config/invite`, `people/{uid}`, `progress/{uid}` (private), `deck/fixes` (shared card corrections and flags).
 Vocabulary, sentences and notes were written by Claude.

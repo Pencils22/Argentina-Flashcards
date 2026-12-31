@@ -62,3 +62,10 @@ li.w>button{width:100%;border:0;background:none;text-align:left;font-weight:400;
 .full{display:flex;flex-direction:column;align-items:center;text-align:center;padding:4px 0 20px}
 .full .sun{width:120px}.full .word{font-size:34px}
 #card select{max-width:320px}
+
+.day{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin:0 0 12px;font-size:15px;color:var(--soft)}
+.day span{padding:4px 12px;border-radius:8px}
+.day .on{background:var(--pale);color:var(--ink);font-weight:600}
+.undo{margin:0 0 8px;font-size:15px}
+button.flag{font-size:15px;color:var(--soft)}
+.fl{width:100%;padding:12px 0}.fl small{display:block;color:var(--soft)}
