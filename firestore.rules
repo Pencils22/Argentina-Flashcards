@@ -1,0 +1,30 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{db}/documents {
+    function signedIn() { return request.auth != null; }
+    function me() { return request.auth.uid; }
+    function owner() { return signedIn() && get(/databases/$(db)/documents/config/owner).data.uid == me(); }
+    function member() { return signedIn() && exists(/databases/$(db)/documents/people/$(me())); }
+
+    // The first person to sign in claims the site. After that nobody can change it.
+    match /config/owner {
+      allow get: if signedIn();
+      allow create: if signedIn() && request.resource.data.keys().hasOnly(['uid']) && request.resource.data.uid == me();
+    }
+    match /config/invite { allow get, create, update: if owner(); }
+
+    match /people/{id} {
+      allow get: if signedIn() && (me() == id || owner());
+      allow list: if owner();
+      allow create: if signedIn() && me() == id
+        && request.resource.data.keys().hasOnly(['name', 'code'])
+        && request.resource.data.name is string && request.resource.data.name.size() > 0 && request.resource.data.name.size() <= 40
+        && (owner() || request.resource.data.code == get(/databases/$(db)/documents/config/invite).data.code);
+      allow delete: if owner() && me() != id;
+    }
+
+    // Each person's progress is theirs alone. Card corrections are shared by everyone who joined.
+    match /progress/{id} { allow get, create, update: if member() && me() == id; }
+    match /deck/fixes { allow get, create, update: if member(); }
+  }
+}

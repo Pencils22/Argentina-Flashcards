@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Argentine Spanish flashcards</title>
+<meta name="description" content="Flashcards for everyday Argentine Spanish.">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#74acdf">
+<meta name="apple-mobile-web-app-title" content="Argentine">
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon.png"><link rel="apple-touch-icon" href="icon.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="style.css"></head><body>
+<header><h1>Argentine Spanish</h1><nav id="nav" aria-label="Sections" hidden>
+<button id="t-practice">Practice</button><button id="t-words">Words</button><button id="t-options">Options</button></nav></header>
+<main><div id="warn" role="status" hidden></div><div id="view"><p>Loading…</p></div></main>
+<footer id="foot" hidden><p class="stats" id="stats"></p></footer>
+<noscript>This site needs JavaScript.</noscript>
+<script type="module">
+import {firebaseConfig} from './config.js';
+if(firebaseConfig.apiKey)import('./app.js').catch(()=>{document.getElementById('view').textContent='The site could not load. Check your connection, then reload the page.'});
+else document.getElementById('view').innerHTML='<h2>Almost ready</h2><p>Sign-in is still being set up. Please come back soon.</p>';
+</script></body></html>

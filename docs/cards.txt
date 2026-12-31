@@ -1,0 +1,100 @@
+hola|hello;hi||c|Hola, ¿todo bien?|Hi, all good?|
+chau|bye;goodbye||a|Chau, nos vemos mañana.|Bye, see you tomorrow.|From Italian "ciao". "Adiós" sounds more final.
+vos|you (informal, one person)||a|¿Y vos, de dónde sos?|And you, where are you from?|Used in Argentina instead of "tú".
+gracias|thank you;thanks||c|Muchas gracias por la ayuda.|Thank you very much for the help.|
+por favor|please||c|Un café, por favor.|A coffee, please.|
+sos|you are (vos form)|vos sos|a|Vos sos muy amable.|You are very kind.|"Tú eres" elsewhere.
+tenés|you have (vos form)|vos tenés|a|¿Tenés hambre?|Are you hungry?|"Tienes" elsewhere. Spanish says "to have hunger".
+quiero|I want|yo quiero|c|Quiero aprender castellano.|I want to learn Spanish.|Argentines often call the language "castellano".
+dale|okay;ok;sure;go ahead;all right;alright||a|—¿Vamos al cine? —¡Dale!|"Shall we go to the movies?" "Sure!"|The everyday way to agree to a plan.
+¿cómo andás?|how are you doing?;how are you;how's it going||a|Hola, Juli, ¿cómo andás?|Hi, Juli, how are you doing?|Literally "how do you walk?"
+necesito|I need|yo necesito|c|Necesito un minuto.|I need a minute.|
+querés|you want;do you want (vos form)|vos querés|a|¿Querés un mate?|Do you want a mate?|"Quieres" elsewhere.
+el agua|water||c|¿Me das un vaso de agua?|Can you give me a glass of water?|Takes "el" but is feminine: "el agua fría".
+acá|here|aquí|a|Vivo acá cerca.|I live near here.|"Aquí" is understood, but "acá" is what people say.
+podés|you can;can you (vos form)|vos podés|a|¿Me podés ayudar?|Can you help me?|"Puedes" elsewhere.
+tengo|I have|yo tengo|c|Tengo dos hermanas.|I have two sisters.|
+hay|there is;there are||c|Hay mucha gente en la calle.|There are a lot of people in the street.|One form for both singular and plural.
+¿dónde?|where?||c|¿Dónde queda el baño?|Where is the bathroom?|
+¿cuánto?|how much?||c|¿Cuánto sale esto?|How much does this cost?|In Argentina you often ask what something "sale".
+che|hey;hey (to get attention)||a|Che, ¿tenés un minuto?|Hey, do you have a minute?|Friendly and informal.
+la plata|money (everyday word);money;silver|el dinero|a|No tengo plata.|I don't have any money.|Literally "silver". "Dinero" sounds more formal.
+el colectivo|city bus;bus|el autobús|a|El colectivo tarda mucho.|The bus is taking a long time.|
+hoy|today||c|Hoy hace calor.|It's hot today.|
+mañana|tomorrow;morning||c|Mañana te llamo.|I'll call you tomorrow.|"La mañana" means "the morning".
+ayer|yesterday||c|Ayer comimos asado.|Yesterday we ate barbecue.|
+ahora|now||c|Ahora no puedo hablar.|I can't talk now.|
+vení|come (command);come here|vení acá|a|Vení a casa esta noche.|Come to my place tonight.|"Ven" elsewhere.
+mirá|look (command);look at||a|Mirá qué lindo día.|Look what a nice day it is.|"Mira" elsewhere. The stress is on the last syllable.
+decime|tell me (command)||a|Decime la verdad.|Tell me the truth.|"Dime" elsewhere.
+andá|go (command)||a|Andá a dormir.|Go to sleep.|"Ve" elsewhere.
+la casa|house;home||c|Estoy en casa.|I'm at home.|
+el departamento|apartment;flat||c|Alquilo un departamento chico.|I rent a small apartment.|"Piso" in Spain.
+la calle|street||c|Cruzá la calle con cuidado.|Cross the street carefully.|
+la cuadra|city block;block||a|Queda a tres cuadras.|It's three blocks away.|Distances in the city are given in "cuadras".
+la comida|food;meal||c|La comida está lista.|The food is ready.|
+el mate|mate (the drink);yerba mate||a|¿Tomamos unos mates?|Shall we have some mate?|Shared from one cup and straw.
+el auto|car||a|Dejé el auto en la esquina.|I left the car on the corner.|"Coche" in Spain, "carro" in much of Latin America.
+el subte|subway;metro;underground||a|Voy al centro en subte.|I take the subway downtown.|Short for "subterráneo".
+el amigo|friend|la amiga|c|Es un amigo del trabajo.|He's a friend from work.|
+el trabajo|work;job (standard word)||c|Tengo mucho trabajo.|I have a lot of work.|
+el laburo|work;job (slang)||s|Salgo del laburo a las seis.|I get off work at six.|From Italian "lavoro". Very common in casual talk.
+lindo|nice;pretty;lovely;cute;beautiful|linda|a|¡Qué lindo lugar!|What a lovely place!|Used for people, places, weather and plans.
+comer|to eat||c|¿Qué querés comer?|What do you want to eat?|
+tomar|to drink;to take;to have (a drink)|beber|c|¿Qué vas a tomar?|What are you going to drink?|Also used for transport: "tomar el subte".
+salir|to go out;to leave;to exit||c|¿Salimos esta noche?|Shall we go out tonight?|
+entender|to understand||c|No entiendo, ¿podés repetir?|I don't understand, can you repeat that?|
+hablar|to speak;to talk||c|¿Hablás inglés?|Do you speak English?|
+saber|to know (a fact);to know how||c|¿Sabés dónde queda?|Do you know where it is?|For facts and skills. For people and places, use "conocer".
+conocer|to know (a person or place);to meet||c|¿Conocés Mendoza?|Have you been to Mendoza?|
+agarrar|to grab;to take;to catch||a|Agarrá las llaves.|Grab the keys.|Use this and not "coger", which is a vulgar word for sex in Argentina.
+siempre|always||c|Siempre llegás tarde.|You always arrive late.|
+nunca|never||c|Nunca probé el mate.|I've never tried mate.|
+ya|already||c|Ya comí, gracias.|I already ate, thanks.|Argentines use the simple past here: "ya comí".
+todavía|still;yet||c|Todavía no terminé.|I haven't finished yet.|
+recién|just;just now;only just||a|Recién llego.|I just got here.|
+la remera|T-shirt;tshirt;tee||a|Me compré una remera negra.|I bought myself a black T-shirt.|"Camiseta" in Spain. In Argentina that is usually a sports jersey or undershirt.
+la campera|jacket;coat||a|Llevá una campera, hace frío.|Take a jacket, it's cold.|"Chaqueta" elsewhere.
+las zapatillas|sneakers;trainers;running shoes;tennis shoes||a|Estas zapatillas son cómodas.|These sneakers are comfortable.|
+la heladera|fridge;refrigerator||a|La leche está en la heladera.|The milk is in the fridge.|"Nevera" or "refrigerador" elsewhere.
+el celular|cell phone;cellphone;mobile phone;mobile;phone||c|Me quedé sin batería en el celular.|My phone ran out of battery.|"Móvil" in Spain.
+la computadora|computer||c|Se me rompió la computadora.|My computer broke.|"Ordenador" in Spain.
+el bondi|bus (slang)||s|Perdí el bondi.|I missed the bus.|The casual word for "colectivo".
+la guita|money (slang);cash||s|Me quedé sin guita.|I ran out of money.|The casual word for "plata".
+la medialuna|croissant||a|Dos medialunas y un café con leche.|Two croissants and a coffee with milk.|Literally "half moon". Smaller and sweeter than a French croissant.
+las facturas|pastries;sweet pastries||a|Compré facturas para la merienda.|I bought pastries for our afternoon snack.|"Factura" also means "invoice".
+el asado|barbecue;bbq;grilled meat||a|El domingo hacemos un asado.|We're having a barbecue on Sunday.|Both the food and the event.
+la cerveza|beer (standard word)||c|Una cerveza bien fría, por favor.|A really cold beer, please.|
+la birra|beer (slang)||s|¿Vamos por unas birras?|Shall we go for some beers?|From Italian.
+la frutilla|strawberry||a|Quiero helado de frutilla.|I want strawberry ice cream.|"Fresa" elsewhere.
+la palta|avocado||a|Tostadas con palta.|Toast with avocado.|"Aguacate" elsewhere.
+el ananá|pineapple||a|El ananá está muy dulce.|The pineapple is very sweet.|"Piña" elsewhere.
+el choclo|corn;corn on the cob;sweetcorn||a|Una empanada de choclo.|A corn empanada.|"Maíz" or "elote" elsewhere.
+la manteca|butter||a|Pan con manteca y dulce de leche.|Bread with butter and dulce de leche.|"Mantequilla" elsewhere, where "manteca" usually means lard.
+la pileta|swimming pool;pool;sink||a|Los chicos están en la pileta.|The kids are in the pool.|"Piscina" elsewhere. It can also mean a sink.
+la vereda|sidewalk;pavement||a|Nos sentamos en la vereda.|We sat on the sidewalk.|"Acera" in Spain.
+la pollera|skirt||a|Me gusta tu pollera.|I like your skirt.|"Falda" elsewhere.
+la valija|suitcase||a|Ya hice la valija.|I already packed my suitcase.|"Maleta" elsewhere.
+los anteojos|glasses;eyeglasses||a|No veo nada sin anteojos.|I can't see anything without my glasses.|"Gafas" in Spain.
+la birome|ballpoint pen;pen||a|¿Me prestás una birome?|Can you lend me a pen?|Named after its inventor, László Bíró, who moved to Argentina.
+la canilla|tap;faucet||a|Cerrá bien la canilla.|Turn the tap off properly.|"Grifo" in Spain.
+manejar|to drive||c|¿Sabés manejar?|Do you know how to drive?|"Conducir" in Spain.
+estacionar|to park||c|Acá no podés estacionar.|You can't park here.|"Aparcar" in Spain.
+prender|to turn on;to switch on|encender|a|¿Prendés la luz?|Can you turn on the light?|
+apagar|to turn off;to switch off||c|Apagá la tele.|Turn off the TV.|
+el tipo|guy;man||c|Ese tipo es muy raro.|That guy is really strange.|Casual, as "guy" is in English.
+el pibe|kid;boy;young guy;guy (slang)|la piba|s|Los pibes juegan a la pelota.|The kids are playing ball.|"Piba" for a girl.
+la mina|woman;girl;chick (slang)||s|Conocí a una mina muy divertida.|I met a really fun woman.|Common, but some people find it disrespectful. Learn to recognize it first.
+re|really;very;so (slang, before an adjective)||s|La película está re buena.|The movie is really good.|Goes straight before the word: "re lindo", "re caro".
+copado|cool (slang);awesome;great|copada|s|¡Qué copado!|How cool!|For people, things and plans.
+posta|for real;seriously;really (slang)||s|¿Posta? No te creo.|For real? I don't believe you.|
+ni idea|no idea||c|—¿Qué hora es? —Ni idea.|"What time is it?" "No idea."|
+qué sé yo|who knows;I don't know;what do I know||a|Era grande, azul, qué sé yo.|It was big, blue, I don't know.|A filler Argentines use constantly.
+tener ganas de|to feel like (doing something);to want to|tener ganas|c|Tengo ganas de salir.|I feel like going out.|
+la fiaca|laziness (slang)||s|Me da fiaca cocinar.|I can't be bothered to cook.|"Tengo fiaca" means "I feel lazy".
+bancar|to support;to put up with;to stand;to wait (slang)||s|Bancame un minuto.|Hang on a minute.|"Te banco" means "I've got your back".
+laburar|to work (slang)||s|Mañana no laburo.|I'm not working tomorrow.|
+el quilombo|mess;chaos (slang)||s|Tu pieza es un quilombo.|Your room is a mess.|Very common among friends. Avoid it in formal settings.
+la boludez|nonsense;stupid thing;something stupid (rude)||r|No digas boludeces.|Don't talk nonsense.|Avoid it in formal settings.
+boludo|dude;idiot (rude slang)|boluda|r|Che, boludo, ¿venís o no?|Hey, dude, are you coming or not?|Friendly between close friends, an insult to strangers. Tone decides.
+todo bien|all good;everything's fine;everything is fine||c|Tranquilo, está todo bien.|Relax, it's all good.|Also a greeting: "¿Todo bien?"

@@ -1,0 +1,9 @@
+const {initializeTestEnvironment:I,assertSucceeds:Y,assertFails:N}=require('@firebase/rules-unit-testing');const fs=require('fs');const {doc,getDoc,setDoc,deleteDoc,getDocs,collection}=require('firebase/firestore');
+(async()=>{const e=await I({projectId:'demo-rules',firestore:{host:'127.0.0.1',port:8085,rules:fs.readFileSync('/mnt/project-files/website/firestore.rules','utf8')}});await e.clearFirestore();
+const d=u=>u?e.authenticatedContext(u).firestore():e.unauthenticatedContext().firestore(),[a,b,c,z]=[d('a'),d('b'),d('c'),d()];const D=(x,p)=>doc(x,p);let n=0;const y=async p=>{await Y(p);n++},f=async p=>{await N(p);n++};
+await f(getDoc(D(z,'config/owner')));await f(setDoc(D(b,'config/owner'),{uid:'a'}));await y(setDoc(D(a,'config/owner'),{uid:'a'}));await f(setDoc(D(b,'config/owner'),{uid:'b'}));await f(deleteDoc(D(a,'config/owner')));
+await f(setDoc(D(b,'people/b'),{name:'b',code:'x'}));await y(setDoc(D(a,'config/invite'),{code:'k'}));await f(getDoc(D(b,'config/invite')));await f(setDoc(D(b,'config/invite'),{code:'x'}));
+await f(setDoc(D(b,'progress/b'),{q:1}));await f(setDoc(D(b,'people/b'),{name:'b'}));await f(setDoc(D(b,'people/c'),{name:'b',code:'k'}));await y(setDoc(D(b,'people/b'),{name:'b',code:'k'}));await y(setDoc(D(a,'people/a'),{name:'a',code:''}));
+await y(setDoc(D(b,'progress/b'),{q:1}));await f(getDoc(D(a,'progress/b')));await f(setDoc(D(a,'progress/b'),{q:2}));await f(getDoc(D(c,'deck/fixes')));await y(getDoc(D(b,'deck/fixes')));await y(setDoc(D(b,'deck/fixes'),{cards:{}}));await f(setDoc(D(c,'deck/fixes'),{cards:{}}));
+await f(getDocs(collection(b,'people')));await y(getDocs(collection(a,'people')));await f(deleteDoc(D(b,'people/a')));await y(deleteDoc(D(a,'people/b')));await f(getDoc(D(b,'progress/b')));await f(setDoc(D(b,'other/x'),{}));
+console.log('rules checks passed',n);await e.cleanup();process.exit(0)})().catch(e=>{console.error(e.message);process.exit(1)})
