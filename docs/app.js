@@ -1,13 +1,18 @@
 import * as cloud from './cloud.js';
 // Rules: change these to change how learning works.
 const GAPS=[1,2,4,7,14,21,30,45,60],BACK=3,TYPE_SPANISH_FROM=3;
-const DEFAULTS={perDay:5,answer:'typed',count:'daily',miss:'keep',goal:10};
+const DEFAULTS={perDay:5,answer:'typed',count:'daily',miss:'keep',goal:10,cat:'all'};
+const CATS={greet:'Greetings and basics',ask:'Questions and little words',people:'People and family',food:'Food and drink',home:'Home',city:'City and transport',clothes:'Clothes',body:'Body and health',time:'Time and dates',shop:'Money and shopping',verbs:'Everyday verbs',desc:'Describing things',work:'Work, school and tech',out:'Weather and nature',fun:'Free time and football',slang:'Slang'};
 const TAGS={c:'Common word',a:'Argentine',s:'Argentine slang',r:'Argentine slang, rude'};
 const $=i=>document.getElementById(i),view=$('view');
 const esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
 const plain=s=>s.toLowerCase().replace(/\([^)]*\)/g,' ').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/['’]/g,'').replace(/[^a-z0-9]+/g,' ').trim();
 const norm=s=>plain(s).replace(/^(el|la|los|las|un|una|the|a|an|to) (?=.)/,'');
-const CARD0=(await(await fetch('cards.txt')).text()).trim().split('\n').map(l=>{const[es,en,alt,tag,s,t,note,say='']=l.split('|');return{id:norm(es).replace(/ /g,'-'),es,en,alt:alt?alt.split(';'):[],tag,s,t,note,say}});
+// words.txt: the first part, above ---, is learned first and in order. The rest is taken one category at a time in turn.
+const card=l=>{const[es,en,alt,tag,s,t,note,say='',cat]=l.split('|');return{id:norm(es).replace(/ /g,'-'),es,en,alt:alt?alt.split(';'):[],tag,s,t,note,say,cat}};
+const [first,rest]=(await(await fetch('words.txt')).text()).trim().split('\n---\n').map(p=>p.split('\n').map(card));
+const seat={},CARD0=[...first,...rest.map(c=>({c,n:seat[c.cat]=(seat[c.cat]||0)+1})).sort((a,b)=>a.n-b.n).map(x=>x.c)];
+const catSelect=(id,all,v)=>`<select id="${id}" aria-label="Category"><option value="all">${all}</option>${Object.entries(CATS).map(([k,l])=>`<option value="${k}"${v===k?' selected':''}>${l}</option>`).join('')}</select>`;
 // F: a native speaker's checks and corrections, shared by everyone who uses the page
 let F={cards:{}},CARDS=[],byId={};
 const fixed=c=>{const f=F.cards[c.id]||{},x={...c};for(const k of['es','en','say','s','t','note'])if(typeof f[k]==='string')x[k]=f[k];return x};
@@ -29,7 +34,7 @@ function grade(p,ok,t,o){
   return{...p,d:o.count==='daily'?t+GAPS[Math.min(p.g,GAPS.length)-1]:t};
 }
 const due=()=>CARDS.filter(c=>{const p=P(c.id);return p&&p.r==null&&p.d<=today()}).sort((a,b)=>P(a.id).d-P(b.id).d);
-const fresh=()=>CARDS.filter(c=>!P(c.id));
+const fresh=()=>CARDS.filter(c=>!P(c.id)&&(opt().cat==='all'||c.cat===opt().cat));
 function newLeft(){const t=today(),added=CARDS.filter(c=>P(c.id)?.a===t).length,extra=S.opt.extraDay===t?S.opt.extra||0:0;return Math.max(0,Math.min(fresh().length,opt().perDay+extra-added))}
 
 // Saving: Firestore merges only the changed fields, keeps a copy on the device, and sends it later when offline.
@@ -43,8 +48,9 @@ function warn(msg,label,fn){const w=$('warn');w.hidden=!msg;w.textContent=msg;if
 function sun(n){const pic=n==null;let r='';const G=goal(),w=Math.min(11,110/G);for(let i=0;i<G;i++)r+=`<path d="M100 14 L${100+w} 52 Q100 47 ${100-w} 52Z" transform="rotate(${i*360/G} 100 100)" fill="${pic||i<n?'#f6b40e':'#fff'}" stroke="#0f2c45" stroke-width="3" stroke-linejoin="round"/>`;
   return `<svg class="sun" viewBox="0 0 200 200" ${pic?'aria-hidden="true"':`role="img" aria-label="${n} of ${G} correct answers"`}>${r}<circle cx="100" cy="100" r="42" fill="#f6b40e" stroke="#0f2c45" stroke-width="3"/>${pic?'':`<text x="100" y="114" text-anchor="middle" font-size="40" font-weight="700" fill="#0f2c45" font-family="Archivo,Arial,sans-serif">${n}</text>`}</svg>${pic?'':`<p class="count" aria-hidden="true">${n} of ${G} correct for this word</p>`}`}
 const words1=n=>`${n} word${n===1?'':'s'}`;
+const where=()=>opt().cat==='all'?'the deck':'"'+CATS[opt().cat]+'"';
 function summary(more){const t=today(),v=CARDS.map(c=>P(c.id)).filter(Boolean),did=v.filter(p=>p.l===t||p.a===t).length,next=Math.min(...v.filter(p=>p.r==null).map(p=>p.d-t));
-  return`<p class="ans">${did?`You practiced ${words1(did)} today.`:'Nothing is due today.'}</p><p class="note">${next===Infinity?'':next<=1?'Your next review is tomorrow. ':`Your next review is in ${next} days. `}${more?`${words1(more)} in the deck are still new to you.`.replace(/^1 word in the deck are/,'1 word in the deck is'):'You have started every word in the deck.'}</p>`}
+  return`<p class="ans">${did?`You practiced ${words1(did)} today.`:'Nothing is due today.'}</p><p class="note">${next===Infinity?'':next<=1?'Your next review is tomorrow. ':`Your next review is in ${next} days. `}${more?`${words1(more)} in ${where()} still to start.`:`You have started every word in ${where()}.`}</p>`}
 function stats(){const v=CARDS.map(c=>P(c.id)),done=v.filter(p=>p?.r!=null).length,learn=v.filter(p=>p&&p.r==null).length;
   $('stats').innerHTML=`<span><b>${due().length+newLeft()}</b> to do today</span><span><b>${learn}</b> learning</span><span><b>${done}</b> completed</span>`}
 
@@ -60,13 +66,16 @@ function answer(ok){touched=true;
   draw();
 }
 function check(){const v=$('ans').value;if(!v.trim())return;typed=v;
-  const list=spanish()?[cur.es,...cur.alt]:cur.en;answer(list.some(a=>norm(a)===norm(v)))}
+  // In Spanish, another everyday word with exactly the same meaning also counts. Slang cards want the slang word.
+  const same=/[sr]/.test(cur.tag)?[]:CARDS.filter(c=>c.en.some(m=>cur.en.slice(0,3).includes(m)));
+  const list=spanish()?[cur,...same].flatMap(c=>[c.es,...c.alt]):cur.en;answer(list.some(a=>norm(a)===norm(v)))}
 const sound=c=>c.say?`<p class="sound">${esc(c.say)}</p>`:'';
 const sentence=c=>`<div class="sent"><p lang="es-AR">${esc(c.s)}</p><p>${esc(c.t)}</p></div>${c.note?`<p class="note">${esc(c.note)}</p>`:''}`;
 
 function practice(){
   if(phase==='done'){const more=fresh().length;
-    view.innerHTML=`<div id="card">${sun()}<h2>${free?'Review finished':'Done for today'}</h2>${free?'<p class="note">Reviewing completed words does not change your progress.</p>':summary(more)}<div class="row">${free?'<button class="main" id="b-back">Back to practice</button>':more?`<button class="main" id="b-more">Give me ${Math.min(5,more)} more words</button>`:''}</div></div>`;
+    view.innerHTML=`<div id="card">${sun()}<h2>${free?'Review finished':'Done for today'}</h2>${free?'<p class="note">Reviewing completed words does not change your progress.</p>':summary(more)}<div class="row">${free?'<button class="main" id="b-back">Back to practice</button>':more?`<button class="main" id="b-more">Give me ${Math.min(5,more)} more words</button>`:''}</div>${free?'':`<label for="cat">New words from</label>${catSelect('cat','All categories',opt().cat)}`}</div>`;
+    if($('cat'))$('cat').onchange=e=>{save({opt:{cat:e.target.value}});draw()};
     if($('b-more'))$('b-more').onclick=()=>{const t=today();save({opt:{extraDay:t,extra:(S.opt.extraDay===t?S.opt.extra||0:0)+5}});
       if(!newLeft())save({opt:{extra:S.opt.extra+5}});build()};
     if($('b-back'))$('b-back').onclick=build;return}
@@ -88,34 +97,43 @@ function practice(){
   $('b-next').onclick=step;$('b-next').focus({preventScroll:true});$('b-flip').onclick=()=>answer(!right);
 }
 
-let find='',filter='all';
+let find='',filter='all',group='all';
 function words(){
   const n=CARDS.filter(c=>P(c.id)?.r!=null).length;
-  view.innerHTML=`<div><h2>Words</h2><div class="tools"><input type="search" id="find" placeholder="Search" aria-label="Search words"><select id="filter" aria-label="Show"><option value="all">All words</option><option value="learn">Learning</option><option value="done">Completed</option><option value="new">Not started</option></select></div><div class="row" style="justify-content:flex-start;margin:0 0 14px">${n?'<button id="b-arch">Review completed words</button>':''}<button id="b-check">Check cards with a native speaker</button></div><ul id="list"></ul></div>`;
-  $('find').value=find;$('filter').value=filter;$('find').oninput=e=>{find=e.target.value;list()};$('filter').onchange=e=>{filter=e.target.value;list()};$('b-check').onclick=()=>{tab='check';ci=0;ci=nextUnchecked(-1);draw()};
+  view.innerHTML=`<div><h2>Words</h2><input type="search" id="find" placeholder="Search in Spanish or English" aria-label="Search words"><div class="tools">${catSelect('group','All categories',group)}<select id="filter" aria-label="Show"><option value="all">All words</option><option value="learn">Learning</option><option value="done">Completed</option><option value="new">Not started</option></select></div><div class="row left" style="margin:0 0 14px">${n?'<button id="b-arch">Review completed words</button>':''}<button id="b-check">Check cards with a native speaker</button></div><div id="list"></div></div>`;
+  $('find').value=find;$('filter').value=filter;
+  $('find').oninput=e=>{find=e.target.value;list()};$('filter').onchange=e=>{filter=e.target.value;list()};$('group').onchange=e=>{group=e.target.value;list()};
+  $('b-check').onclick=()=>{tab='check';ckCat=group;ci=nextUnchecked(-1);draw()};
   if(n)$('b-arch').onclick=()=>{free=true;queue=CARDS.filter(c=>P(c.id)?.r!=null).map(c=>c.id).sort(()=>Math.random()-.5);go('practice',true);step()};
+  $('list').onclick=e=>{const b=e.target.closest('button');if(!b)return;const id=b.dataset.id;
+    if(b.dataset.again){save({cards:{[id]:{...P(id),s:0,g:0,r:null,d:today(),m:null}}});return list()}
+    const box=b.nextElementSibling,open=box.hidden;box.hidden=!open;b.setAttribute('aria-expanded',open);if(open)box.innerHTML=full(byId[id])};
   list()}
-function list(){const f=plain(find),t=today();
-  const rows=CARDS.filter(c=>{const p=P(c.id),k=!p?'new':p.r!=null?'done':'learn';return(filter==='all'||filter===k)&&(!f||plain(c.es+' '+c.en.join(' ')).includes(f))});
-  $('list').innerHTML=rows.map(c=>{const p=P(c.id);return`<li><div><b lang="es-AR">${esc(c.es)}</b> ${esc(meaning(c))}${c.say?`<small class="sound">${esc(c.say)}</small>`:''}<small>${TAGS[c.tag]}. ${!p?'Not started':p.r!=null?'Completed':`${p.s} of ${goal()} correct, ${p.d<=t?'due today':`due in ${p.d-t} day${p.d-t>1?'s':''}`}`}</small></div>${p?.r!=null?`<button data-id="${c.id}">Practice again</button>`:''}</li>`}).join('')||`<li>${filter==='done'&&!find?`No completed words yet. A word moves here after ${goal()} correct answers.`:'No words match.'}</li>`;
-  $('list').querySelectorAll('button').forEach(b=>b.onclick=()=>{save({cards:{[b.dataset.id]:{...P(b.dataset.id),s:0,g:0,r:null,d:t,m:null}}});words()})}
+function status(p){const t=today();return!p?'Not started':p.r!=null?'Completed':`${p.s} of ${goal()} correct, ${p.d<=t?'due today':`due in ${p.d-t} day${p.d-t>1?'s':''}`}`}
+const full=c=>{const p=P(c.id);return`${sun(p?.r!=null?goal():p?.s||0)}<p class="word" lang="es-AR">${esc(c.es)}</p>${sound(c)}<p class="tag">${TAGS[c.tag]}</p><p class="ans">${esc(meaning(c))}</p>${sentence(c)}${p?.r!=null?`<button data-id="${c.id}" data-again="1">Practice again</button>`:''}`};
+function list(){const f=plain(find),wide=!f&&filter==='all'&&group==='all';
+  const rows=CARDS.filter(c=>{const p=P(c.id),k=!p?'new':p.r!=null?'done':'learn';return(group==='all'||c.cat===group)&&(filter==='all'||filter===k)&&(!f||plain(c.es+' '+c.en.join(' ')).includes(f))});
+  $('list').innerHTML=Object.keys(CATS).map(k=>{const g=rows.filter(c=>c.cat===k);if(!g.length)return'';
+    return`<details class="cat"${wide?'':' open'}><summary>${CATS[k]} <span>${words1(g.length)}, ${g.filter(c=>P(c.id)).length} started</span></summary><ul>${g.map(c=>`<li class="w"><button data-id="${c.id}" aria-expanded="false"><span><b lang="es-AR">${esc(c.es)}</b> ${esc(meaning(c))}<small>${status(P(c.id))}</small></span></button><div class="full" hidden></div></li>`).join('')}</ul></details>`}).join('')||`<p>${filter==='done'&&!find?`No completed words here yet. A word moves here after ${goal()} correct answers.`:'No words match.'}</p>`}
 
-let ci=0;
-function nextUnchecked(i){for(let k=1;k<=CARD0.length;k++){const j=(i+k)%CARD0.length;if(!F.cards[CARD0[j].id])return j}return -1}
+let ci=0,ckCat='all';
+const toCheck=()=>CARD0.filter(c=>ckCat==='all'||c.cat===ckCat);
+function nextUnchecked(i){const L=toCheck();for(let k=1;k<=L.length;k++){const j=(i+k)%L.length;if(!F.cards[L[j].id])return j}return -1}
 const FIELDS=[['es','Word in Spanish'],['say','How it sounds, for an English speaker. Capitals mark the stress'],['en','Meaning in English. Put ; between other accepted answers'],['s','Example sentence'],['t','Sentence in English'],['note','Note (optional)']];
-function check1(){const n=CARD0.filter(c=>F.cards[c.id]).length;
-  if(ci<0){view.innerHTML=`<div><h2>Every card is checked</h2><p>Thank you. ¡Gracias!</p><div class="row" style="justify-content:flex-start"><button class="main" id="c-words">Back to words</button><button id="c-first">Look through them again</button></div></div>`;
-    $('c-words').onclick=()=>go('words');$('c-first').onclick=()=>{ci=0;draw()};return}
-  const c=CARD0[ci],x=fixed(c),f=F.cards[c.id];
-  view.innerHTML=`<div><h2>¿Se dice así en Argentina?</h2><p class="help">Would you say this? Fix anything that sounds wrong, then save. ${n} of ${CARD0.length} checked.</p><form id="cf" style="display:block;max-width:none">${FIELDS.map(([k,l])=>`<label for="c-${k}">${l}</label><input type="text" id="c-${k}" value="${esc(x[k]||'')}">`).join('')}<p class="help" id="c-state" role="status">${!f?`${TAGS[c.tag]}. Not checked yet.`:f.out?'Left out of the deck.':'Checked.'}</p><div class="row" style="justify-content:flex-start"><button class="main">Save and next</button><button type="button" id="c-out">Leave this word out</button><button type="button" id="c-prev">Previous</button><button type="button" id="c-skip">Skip</button></div></form></div>`;
+function check1(){const L=toCheck(),pick=()=>{$('ckcat').onchange=e=>{ckCat=e.target.value;ci=nextUnchecked(-1);draw()}},n=L.filter(c=>F.cards[c.id]).length;
+  if(ci<0){view.innerHTML=`<div><h2>Every card here is checked</h2><p>Thank you. ¡Gracias!</p>${catSelect('ckcat','All categories',ckCat)}<div class="row" style="justify-content:flex-start"><button class="main" id="c-words">Back to words</button><button id="c-first">Look through them again</button></div></div>`;
+    pick();$('c-words').onclick=()=>go('words');$('c-first').onclick=()=>{ci=0;draw()};return}
+  const c=L[ci],x=fixed(c),f=F.cards[c.id];
+  view.innerHTML=`<div><h2>¿Se dice así en Argentina?</h2><p class="help">Would you say this? Fix anything that sounds wrong, then save. ${n} of ${L.length} checked.</p>${catSelect('ckcat','All categories',ckCat)}<form id="cf" style="display:block;max-width:none">${FIELDS.map(([k,l])=>`<label for="c-${k}">${l}</label><input type="text" id="c-${k}" value="${esc(x[k]||'')}">`).join('')}<p class="help" id="c-state" role="status">${!f?`${TAGS[c.tag]}. Not checked yet.`:f.out?'Left out of the deck.':'Checked.'}</p><div class="row" style="justify-content:flex-start"><button class="main">Save and next</button><button type="button" id="c-out">Leave this word out</button><button type="button" id="c-prev">Previous</button><button type="button" id="c-skip">Skip</button></div></form></div>`;
+  pick();
   const put=v=>{fixes.save({cards:{[c.id]:v}});deck();queue=queue.filter(i=>byId[i]);if(cur)cur=byId[cur.id]||null;ci=nextUnchecked(ci);stats();draw();scrollTo(0,0)};
   $('cf').onsubmit=e=>{e.preventDefault();const v={ok:true,out:false};for(const[k]of FIELDS){const t=$('c-'+k).value.trim();if(!t&&k!=='note'){$('c-state').textContent='Only the note can be empty.';$('c-'+k).focus();return}v[k]=t===(c[k]||'')?null:t}put(v)};
   $('c-out').onclick=()=>put({ok:true,out:true});
-  $('c-prev').onclick=()=>{ci=(ci+CARD0.length-1)%CARD0.length;draw()};$('c-skip').onclick=()=>{ci=(ci+1)%CARD0.length;draw()}}
+  $('c-prev').onclick=()=>{ci=(ci+L.length-1)%L.length;draw()};$('c-skip').onclick=()=>{ci=(ci+1)%L.length;draw()}}
 
 function options(){const o=opt(),sel=(id,l,v,h)=>`<label for="${id}">${l}</label><select id="${id}">${v.map(([a,b])=>`<option value="${a}"${String(o[id])===String(a)?' selected':''}>${b}</option>`).join('')}</select><p class="help">${h}</p>`;
-  view.innerHTML=`<div><h2>Options</h2>${sel('perDay','New words each day',[3,5,10,15,20].map(n=>[n,n]),'Each word comes back at least ten times, so ten new words a day grows to about 100 reviews a day.')}${sel('goal','Correct answers needed to complete a word',[5,8,10,15].map(n=>[n,n]),'These add up over time. They do not need to be back to back.')}${sel('count','How correct answers count',[['daily','Once a day, spread out'],['each','Every time I get it right']],'Spread out takes about six months per word and helps you remember for longer.')}${sel('miss','After a wrong answer',[['keep','Keep my total, show it sooner'],['zero','Start again from zero']],'Either way, you see the word again the same day.')}${sel('answer','How you answer',[['typed','Type it'],['self','Mark myself']],'Missing accents are fine when you type.')}<h2 style="margin-top:36px">How to read the sounds</h2><p>Say the part in CAPITALS loudest: "ah-SHEHR" for "ayer". The spellings follow Buenos Aires speech.</p><ul>${[['sh','for "ll" and "y", as in "calle" and "ya"'],['rr','a rolled r'],['r','a quick tap, close to the "tt" in "butter"'],['h','for "j", a little stronger than in English'],['b','for both "b" and "v", softer in the middle of a word'],['ow','as in "cow"']].map(([a,b])=>`<li><div><b>${a}</b> ${b}</div></li>`).join('')}</ul><p class="help" style="margin-top:28px">Claude wrote these ${CARD0.length} cards. ${CARD0.filter(c=>F.cards[c.id]).length} have been checked by a native speaker.</p></div>`;
-  for(const id of['perDay','goal','count','miss','answer'])$(id).onchange=e=>{save({opt:{[id]:id==='perDay'||id==='goal'?+e.target.value:e.target.value}});queue=[];cur=null}
+  view.innerHTML=`<div><h2>Options</h2>${sel('perDay','New words each day',[3,5,10,15,20].map(n=>[n,n]),'Each word comes back at least ten times, so ten new words a day grows to about 100 reviews a day.')}<label for="cat">New words from</label>${catSelect('cat','All categories',o.cat)}<p class="help">Words you have already started keep coming back, whichever category you pick.</p>${sel('goal','Correct answers needed to complete a word',[5,8,10,15].map(n=>[n,n]),'These add up over time. They do not need to be back to back.')}${sel('count','How correct answers count',[['daily','Once a day, spread out'],['each','Every time I get it right']],'Spread out takes about six months per word and helps you remember for longer.')}${sel('miss','After a wrong answer',[['keep','Keep my total, show it sooner'],['zero','Start again from zero']],'Either way, you see the word again the same day.')}${sel('answer','How you answer',[['typed','Type it'],['self','Mark myself']],'Missing accents are fine when you type.')}<h2 style="margin-top:36px">How to read the sounds</h2><p>Say the part in CAPITALS loudest: "ah-SHEHR" for "ayer". The spellings follow Buenos Aires speech.</p><ul>${[['sh','for "ll" and "y", as in "calle" and "ya"'],['rr','a rolled r'],['r','a quick tap, close to the "tt" in "butter"'],['h','for "j", a little stronger than in English'],['b','for both "b" and "v", softer in the middle of a word'],['ow','as in "cow"']].map(([a,b])=>`<li><div><b>${a}</b> ${b}</div></li>`).join('')}</ul><p class="help" style="margin-top:28px">Claude wrote these ${CARD0.length} cards. ${CARD0.filter(c=>F.cards[c.id]).length} have been checked by a native speaker.</p></div>`;
+  for(const id of['perDay','cat','goal','count','miss','answer'])$(id).onchange=e=>{save({opt:{[id]:id==='perDay'||id==='goal'?+e.target.value:e.target.value}});queue=[];cur=null}
   account()}
 
 function draw(){for(const t of['practice','words','options'])$('t-'+t).toggleAttribute('aria-current',false),tab===t&&$('t-'+t).setAttribute('aria-current','page');

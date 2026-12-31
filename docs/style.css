@@ -54,3 +54,11 @@ section.panel{margin-top:36px}
 summary{padding:14px 0;font-weight:600;cursor:pointer}
 header{padding-top:max(14px,env(safe-area-inset-top))}
 footer{padding-bottom:max(14px,env(safe-area-inset-bottom))}
+summary span{font-weight:400;color:var(--soft);font-size:15px;margin-left:6px}
+details.cat{border-top:2px solid var(--sky)}
+details.cat summary{font-size:19px}
+li.w{display:block;padding:0}
+li.w>button{width:100%;border:0;background:none;text-align:left;font-weight:400;padding:10px 0;border-radius:0}
+.full{display:flex;flex-direction:column;align-items:center;text-align:center;padding:4px 0 20px}
+.full .sun{width:120px}.full .word{font-size:34px}
+#card select{max-width:320px}

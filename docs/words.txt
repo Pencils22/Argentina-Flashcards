@@ -1,0 +1,501 @@
+hola|hello;hi||c|Hola, ¿todo bien?|Hi, all good?||OH-lah|greet
+chau|bye;goodbye||a|Chau, nos vemos mañana.|Bye, see you tomorrow.|From Italian "ciao". "Adiós" sounds more final.|chow|greet
+vos|you (informal, one person)||a|¿Y vos, de dónde sos?|And you, where are you from?|Used in Argentina instead of "tú".|bohs|greet
+gracias|thank you;thanks||c|Muchas gracias por la ayuda.|Thank you very much for the help.||GRAH-syahs|greet
+por favor|please||c|Un café, por favor.|A coffee, please.||pohr fah-BOHR|greet
+sos|you are (vos form)|vos sos|a|Vos sos muy amable.|You are very kind.|"Tú eres" elsewhere.|sohs|greet
+tenés|you have (vos form)|vos tenés|a|¿Tenés hambre?|Are you hungry?|"Tienes" elsewhere. Spanish says "to have hunger".|teh-NEHS|greet
+quiero|I want|yo quiero|c|Quiero aprender castellano.|I want to learn Spanish.|Argentines often call the language "castellano".|KYEH-roh|greet
+dale|okay;ok;sure;go ahead;all right;alright||a|—¿Vamos al cine? —¡Dale!|"Shall we go to the movies?" "Sure!"|The everyday way to agree to a plan.|DAH-leh|greet
+¿cómo andás?|how are you doing?;how are you;how's it going||a|Hola, Juli, ¿cómo andás?|Hi, Juli, how are you doing?|Literally "how do you walk?"|KOH-moh ahn-DAHS|greet
+necesito|I need|yo necesito|c|Necesito un minuto.|I need a minute.||neh-seh-SEE-toh|greet
+querés|you want;do you want (vos form)|vos querés|a|¿Querés un mate?|Do you want a mate?|"Quieres" elsewhere.|keh-REHS|greet
+el agua|water||c|¿Me das un vaso de agua?|Can you give me a glass of water?|Takes "el" but is feminine: "el agua fría".|ehl AH-gwah|food
+acá|here|aquí|a|Vivo acá cerca.|I live near here.|"Aquí" is understood, but "acá" is what people say.|ah-KAH|ask
+podés|you can;can you (vos form)|vos podés|a|¿Me podés ayudar?|Can you help me?|"Puedes" elsewhere.|poh-DEHS|greet
+tengo|I have|yo tengo|c|Tengo dos hermanas.|I have two sisters.||TEHN-goh|greet
+hay|there is;there are||c|Hay mucha gente en la calle.|There are a lot of people in the street.|One form for both singular and plural.|eye|ask
+¿dónde?|where?||c|¿Dónde queda el baño?|Where is the bathroom?||DOHN-deh|ask
+¿cuánto?|how much?||c|¿Cuánto sale esto?|How much does this cost?|In Argentina you often ask what something "sale".|KWAHN-toh|ask
+che|hey;hey (to get attention)||a|Che, ¿tenés un minuto?|Hey, do you have a minute?|Friendly and informal.|cheh|greet
+la plata|money (everyday word);money;silver|el dinero|a|No tengo plata.|I don't have any money.|Literally "silver". "Dinero" sounds more formal.|lah PLAH-tah|shop
+el colectivo|city bus;bus|el autobús|a|El colectivo tarda mucho.|The bus is taking a long time.||ehl koh-lehk-TEE-boh|city
+hoy|today||c|Hoy hace calor.|It's hot today.||oy|time
+mañana|tomorrow;morning||c|Mañana te llamo.|I'll call you tomorrow.|"La mañana" means "the morning".|mah-NYAH-nah|time
+ayer|yesterday||c|Ayer comimos asado.|Yesterday we ate barbecue.||ah-SHEHR|time
+ahora|now||c|Ahora no puedo hablar.|I can't talk now.||ah-OH-rah|time
+vení|come (command);come here|vení acá|a|Vení a casa esta noche.|Come to my place tonight.|"Ven" elsewhere.|beh-NEE|verbs
+mirá|look (command);look at||a|Mirá qué lindo día.|Look what a nice day it is.|"Mira" elsewhere. The stress is on the last syllable.|mee-RAH|verbs
+decime|tell me (command)||a|Decime la verdad.|Tell me the truth.|"Dime" elsewhere.|deh-SEE-meh|verbs
+andá|go (command)||a|Andá a dormir.|Go to sleep.|"Ve" elsewhere.|ahn-DAH|verbs
+la casa|house;home||c|Estoy en casa.|I'm at home.||lah KAH-sah|home
+el departamento|apartment;flat||c|Alquilo un departamento chico.|I rent a small apartment.|"Piso" in Spain.|ehl deh-pahr-tah-MEHN-toh|home
+la calle|street||c|Cruzá la calle con cuidado.|Cross the street carefully.||lah KAH-sheh|city
+la cuadra|city block;block||a|Queda a tres cuadras.|It's three blocks away.|Distances in the city are given in "cuadras".|lah KWAH-drah|city
+la comida|food;meal||c|La comida está lista.|The food is ready.||lah koh-MEE-dah|food
+el mate|mate (the drink);yerba mate||a|¿Tomamos unos mates?|Shall we have some mate?|Shared from one cup and straw.|ehl MAH-teh|food
+el auto|car||a|Dejé el auto en la esquina.|I left the car on the corner.|"Coche" in Spain, "carro" in much of Latin America.|ehl OW-toh|city
+el subte|subway;metro;underground||a|Voy al centro en subte.|I take the subway downtown.|Short for "subterráneo".|ehl SOOB-teh|city
+el amigo|friend|la amiga|c|Es un amigo del trabajo.|He's a friend from work.||ehl ah-MEE-goh|people
+el trabajo|work;job (standard word)||c|Tengo mucho trabajo.|I have a lot of work.||ehl trah-BAH-hoh|work
+el laburo|work;job (slang)||s|Salgo del laburo a las seis.|I get off work at six.|From Italian "lavoro". Very common in casual talk.|ehl lah-BOO-roh|slang
+lindo|nice;pretty;lovely;cute;beautiful|linda|a|¡Qué lindo lugar!|What a lovely place!|Used for people, places, weather and plans.|LEEN-doh|desc
+comer|to eat||c|¿Qué querés comer?|What do you want to eat?||koh-MEHR|verbs
+tomar|to drink;to take;to have (a drink)|beber|c|¿Qué vas a tomar?|What are you going to drink?|Also used for transport: "tomar el subte".|toh-MAHR|verbs
+salir|to go out;to leave;to exit||c|¿Salimos esta noche?|Shall we go out tonight?||sah-LEER|verbs
+entender|to understand||c|No entiendo, ¿podés repetir?|I don't understand, can you repeat that?||ehn-tehn-DEHR|verbs
+hablar|to speak;to talk||c|¿Hablás inglés?|Do you speak English?||ah-BLAHR|verbs
+saber|to know (a fact);to know how||c|¿Sabés dónde queda?|Do you know where it is?|For facts and skills. For people and places, use "conocer".|sah-BEHR|verbs
+conocer|to know (a person or place);to meet||c|¿Conocés Mendoza?|Have you been to Mendoza?||koh-noh-SEHR|verbs
+agarrar|to grab;to take;to catch||a|Agarrá las llaves.|Grab the keys.|Use this and not "coger", which is a vulgar word for sex in Argentina.|ah-gah-RRAHR|verbs
+siempre|always||c|Siempre llegás tarde.|You always arrive late.||SYEHM-preh|ask
+nunca|never||c|Nunca probé el mate.|I've never tried mate.||NOON-kah|ask
+ya|already||c|Ya comí, gracias.|I already ate, thanks.|Argentines use the simple past here: "ya comí".|shah|ask
+todavía|still;yet||c|Todavía no terminé.|I haven't finished yet.||toh-dah-BEE-ah|ask
+recién|just;just now;only just||a|Recién llego.|I just got here.||rreh-SYEHN|ask
+la remera|T-shirt;tshirt;tee||a|Me compré una remera negra.|I bought myself a black T-shirt.|"Camiseta" in Spain. In Argentina that is usually a sports jersey or undershirt.|lah rreh-MEH-rah|clothes
+la campera|jacket;coat||a|Llevá una campera, hace frío.|Take a jacket, it's cold.|"Chaqueta" elsewhere.|lah kahm-PEH-rah|clothes
+las zapatillas|sneakers;trainers;running shoes;tennis shoes||a|Estas zapatillas son cómodas.|These sneakers are comfortable.||lahs sah-pah-TEE-shahs|clothes
+la heladera|fridge;refrigerator||a|La leche está en la heladera.|The milk is in the fridge.|"Nevera" or "refrigerador" elsewhere.|lah eh-lah-DEH-rah|home
+el celular|cell phone;cellphone;mobile phone;mobile;phone||c|Me quedé sin batería en el celular.|My phone ran out of battery.|"Móvil" in Spain.|ehl seh-loo-LAHR|work
+la computadora|computer||c|Se me rompió la computadora.|My computer broke.|"Ordenador" in Spain.|lah kohm-poo-tah-DOH-rah|work
+el bondi|bus (slang)||s|Perdí el bondi.|I missed the bus.|The casual word for "colectivo".|ehl BOHN-dee|slang
+la guita|money (slang);cash||s|Me quedé sin guita.|I ran out of money.|The casual word for "plata".|lah GHEE-tah|slang
+la medialuna|croissant||a|Dos medialunas y un café con leche.|Two croissants and a coffee with milk.|Literally "half moon". Smaller and sweeter than a French croissant.|lah meh-dyah-LOO-nah|food
+las facturas|pastries;sweet pastries||a|Compré facturas para la merienda.|I bought pastries for our afternoon snack.|"Factura" also means "invoice".|lahs fahk-TOO-rahs|food
+el asado|barbecue;bbq;grilled meat||a|El domingo hacemos un asado.|We're having a barbecue on Sunday.|Both the food and the event.|ehl ah-SAH-doh|food
+la cerveza|beer (standard word)||c|Una cerveza bien fría, por favor.|A really cold beer, please.||lah sehr-BEH-sah|food
+la birra|beer (slang)||s|¿Vamos por unas birras?|Shall we go for some beers?|From Italian.|lah BEE-rrah|slang
+la frutilla|strawberry||a|Quiero helado de frutilla.|I want strawberry ice cream.|"Fresa" elsewhere.|lah froo-TEE-shah|food
+la palta|avocado||a|Tostadas con palta.|Toast with avocado.|"Aguacate" elsewhere.|lah PAHL-tah|food
+el ananá|pineapple||a|El ananá está muy dulce.|The pineapple is very sweet.|"Piña" elsewhere.|ehl ah-nah-NAH|food
+el choclo|corn;corn on the cob;sweetcorn||a|Una empanada de choclo.|A corn empanada.|"Maíz" or "elote" elsewhere.|ehl CHOH-kloh|food
+la manteca|butter||a|Pan con manteca y dulce de leche.|Bread with butter and dulce de leche.|"Mantequilla" elsewhere, where "manteca" usually means lard.|lah mahn-TEH-kah|food
+la pileta|swimming pool;pool;sink||a|Los chicos están en la pileta.|The kids are in the pool.|"Piscina" elsewhere. It can also mean a sink.|lah pee-LEH-tah|home
+la vereda|sidewalk;pavement||a|Nos sentamos en la vereda.|We sat on the sidewalk.|"Acera" in Spain.|lah beh-REH-dah|city
+la pollera|skirt||a|Me gusta tu pollera.|I like your skirt.|"Falda" elsewhere.|lah poh-SHEH-rah|clothes
+la valija|suitcase||a|Ya hice la valija.|I already packed my suitcase.|"Maleta" elsewhere.|lah bah-LEE-hah|city
+los anteojos|glasses;eyeglasses||a|No veo nada sin anteojos.|I can't see anything without my glasses.|"Gafas" in Spain.|lohs ahn-teh-OH-hohs|clothes
+la birome|ballpoint pen;pen||a|¿Me prestás una birome?|Can you lend me a pen?|Named after its inventor, László Bíró, who moved to Argentina.|lah bee-ROH-meh|work
+la canilla|tap;faucet||a|Cerrá bien la canilla.|Turn the tap off properly.|"Grifo" in Spain.|lah kah-NEE-shah|home
+manejar|to drive||c|¿Sabés manejar?|Do you know how to drive?|"Conducir" in Spain.|mah-neh-HAHR|city
+estacionar|to park||c|Acá no podés estacionar.|You can't park here.|"Aparcar" in Spain.|ehs-tah-syoh-NAHR|city
+prender|to turn on;to switch on|encender|a|¿Prendés la luz?|Can you turn on the light?||prehn-DEHR|verbs
+apagar|to turn off;to switch off||c|Apagá la tele.|Turn off the TV.||ah-pah-GAHR|verbs
+el tipo|guy;man||c|Ese tipo es muy raro.|That guy is really strange.|Casual, as "guy" is in English.|ehl TEE-poh|people
+el pibe|kid;boy;young guy;guy (slang)|la piba|s|Los pibes juegan a la pelota.|The kids are playing ball.|"Piba" for a girl.|ehl PEE-beh|slang
+la mina|woman;girl;chick (slang)||s|Conocí a una mina muy divertida.|I met a really fun woman.|Common, but some people find it disrespectful. Learn to recognize it first.|lah MEE-nah|slang
+re|really;very;so (slang, before an adjective)||s|La película está re buena.|The movie is really good.|Goes straight before the word: "re lindo", "re caro".|rreh|slang
+copado|cool (slang);awesome;great|copada|s|¡Qué copado!|How cool!|For people, things and plans.|koh-PAH-doh|slang
+posta|for real;seriously;really (slang)||s|¿Posta? No te creo.|For real? I don't believe you.||POHS-tah|slang
+ni idea|no idea||c|—¿Qué hora es? —Ni idea.|"What time is it?" "No idea."||nee ee-DEH-ah|ask
+qué sé yo|who knows;I don't know;what do I know||a|Era grande, azul, qué sé yo.|It was big, blue, I don't know.|A filler Argentines use constantly.|keh seh SHOH|ask
+tener ganas de|to feel like (doing something);to want to|tener ganas|c|Tengo ganas de salir.|I feel like going out.||teh-NEHR GAH-nahs deh|greet
+la fiaca|laziness (slang)||s|Me da fiaca cocinar.|I can't be bothered to cook.|"Tengo fiaca" means "I feel lazy".|lah FYAH-kah|slang
+bancar|to support;to put up with;to stand;to wait (slang)||s|Bancame un minuto.|Hang on a minute.|"Te banco" means "I've got your back".|bahn-KAHR|slang
+laburar|to work (slang)||s|Mañana no laburo.|I'm not working tomorrow.||lah-boo-RAHR|slang
+el quilombo|mess;chaos (slang)||s|Tu pieza es un quilombo.|Your room is a mess.|Very common among friends. Avoid it in formal settings.|ehl kee-LOHM-boh|slang
+la boludez|nonsense;stupid thing;something stupid (rude)||r|No digas boludeces.|Don't talk nonsense.|Avoid it in formal settings.|lah boh-loo-DEHS|slang
+boludo|dude;idiot (rude slang)|boluda|r|Che, boludo, ¿venís o no?|Hey, dude, are you coming or not?|Friendly between close friends, an insult to strangers. Tone decides.|boh-LOO-doh|slang
+todo bien|all good;everything's fine;everything is fine||c|Tranquilo, está todo bien.|Relax, it's all good.|Also a greeting: "¿Todo bien?"|TOH-doh byehn|greet
+---
+buen día|good morning||a|Buen día, ¿cómo andan?|Good morning, how are you all?|More common in Argentina than "buenos días".|bwehn DEE-ah|greet
+buenas tardes|good afternoon||c|Buenas tardes, tengo una reserva.|Good afternoon, I have a reservation.||BWEH-nahs TAHR-dehs|greet
+buenas noches|good evening;good night||c|Buenas noches, que descanses.|Good night, sleep well.|Works both for arriving and for saying good night.|BWEH-nahs NOH-chehs|greet
+sí|yes||c|Sí, me encanta.|Yes, I love it.||see|greet
+perdón|sorry;excuse me;pardon||c|Perdón, no te escuché.|Sorry, I didn't hear you.||pehr-DOHN|greet
+permiso|excuse me (to get past);may I come in||c|Permiso, ¿puedo pasar?|Excuse me, may I come through?|Say it when squeezing past people or entering someone's home.|pehr-MEE-soh|greet
+de nada|you're welcome||c|—Gracias por todo. —De nada.|"Thanks for everything." "You're welcome."||deh NAH-dah|greet
+no hay drama|no problem;no worries||a|No hay drama, lo hacemos mañana.|No problem, we'll do it tomorrow.|A relaxed way to say something is fine.|noh eye DRAH-mah|greet
+mucho gusto|nice to meet you||c|Mucho gusto, soy Lucía.|Nice to meet you, I'm Lucía.||MOO-choh GOOS-toh|greet
+nos vemos|see you;see you later;see you around||c|Me voy, ¡nos vemos!|I'm off, see you!||nohs BEH-mohs|greet
+hasta mañana|see you tomorrow||c|Hasta mañana, que descanses.|See you tomorrow, sleep well.||AHS-tah mah-NYAH-nah|greet
+me llamo|my name is||c|Me llamo Martín, ¿y vos?|My name is Martín, and you?||meh SHAH-moh|greet
+soy de|I'm from;I am from||c|Soy de Córdoba.|I'm from Córdoba.||soy deh|greet
+claro|of course;sure;right||c|Claro, pasá.|Of course, come in.||KLAH-roh|greet
+tranquilo|calm;relaxed;don't worry|tranquila|c|Tranquilo, hay tiempo.|Don't worry, there's time.||trahn-KEE-loh|greet
+felicitaciones|congratulations||c|¡Felicitaciones por el trabajo nuevo!|Congratulations on the new job!||feh-lee-see-tah-SYOH-nehs|greet
+feliz cumpleaños|happy birthday|feliz cumple|c|¡Feliz cumpleaños, abuela!|Happy birthday, Grandma!|Often shortened to "feliz cumple".|feh-LEES koom-pleh-AH-nyohs|greet
+salud|cheers;bless you;health||c|¡Salud! Por los amigos.|Cheers! To friends.|Said both for a toast and after a sneeze.|sah-LOOD|greet
+buen provecho|enjoy your meal||c|Buen provecho a todos.|Enjoy your meal, everyone.||bwehn proh-BEH-choh|greet
+cuidate|take care (vos form);take care||a|Chau, cuidate mucho.|Bye, take good care.|"Cuídate" elsewhere.|kwee-DAH-teh|greet
+no entiendo|I don't understand||c|No entiendo, ¿me lo explicás?|I don't understand, can you explain it to me?||noh ehn-TYEHN-doh|greet
+¿qué?|what?||c|¿Qué hacés hoy?|What are you doing today?||keh|ask
+¿quién?|who?||c|¿Quién es?|Who is it?||kyehn|ask
+¿cuándo?|when?||c|¿Cuándo llegás?|When do you arrive?||KWAHN-doh|ask
+¿por qué?|why?||c|¿Por qué no venís?|Why don't you come?|Two words in a question. The answer, "porque", is one.|pohr KEH|ask
+porque|because||c|No voy porque estoy cansado.|I'm not going because I'm tired.||POHR-keh|ask
+¿cómo?|how?||c|¿Cómo se dice en castellano?|How do you say it in Spanish?|Also used for "Sorry, what?"|KOH-moh|ask
+¿cuál?|which?;which one?||c|¿Cuál te gusta más?|Which one do you like more?||kwahl|ask
+pero|but||c|Es caro, pero es bueno.|It's expensive, but it's good.||PEH-roh|ask
+con|with||c|Un café con leche.|A coffee with milk.||kohn|ask
+sin|without||c|Una hamburguesa sin cebolla.|A hamburger without onion.||seen|ask
+para|for;in order to||c|Este regalo es para vos.|This present is for you.||PAH-rah|ask
+muy|very||c|Está muy rico.|It's very tasty.||mwee|ask
+más|more||c|¿Querés más?|Do you want more?||mahs|ask
+menos|less;fewer;minus||c|Hoy hace menos frío.|It's less cold today.||MEH-nohs|ask
+mucho|a lot;much|mucha|c|Te quiero mucho.|I love you a lot.||MOO-choh|ask
+poco|a little;not much;little (amount)|un poco|c|Duermo poco.|I don't sleep much.||POH-koh|ask
+también|also;too;as well||c|Yo también quiero.|I want some too.||tahm-BYEHN|ask
+tampoco|neither;not either||c|A mí tampoco me gusta.|I don't like it either.||tahm-POH-koh|ask
+algo|something;anything||c|¿Querés tomar algo?|Do you want something to drink?||AHL-goh|ask
+nada|nothing;anything||c|No pasa nada.|It's nothing.||NAH-dah|ask
+alguien|someone;somebody||c|¿Hay alguien en casa?|Is anyone home?||AHL-gyehn|ask
+nadie|nobody;no one||c|No vino nadie.|Nobody came.||NAH-dyeh|ask
+todos|everyone;everybody;all|todas|c|Vinieron todos.|Everyone came.||TOH-dohs|ask
+otro|another;other;another one|otra|c|¿Me das otro?|Can you give me another one?||OH-troh|ask
+este|this;this one|esta|c|Este es mi barrio.|This is my neighborhood.|Also a filler, like "um".|EHS-teh|ask
+ahí|there||c|Dejalo ahí.|Leave it there.||ah-EE|ask
+allá|over there|allí|a|Viven allá, en el sur.|They live over there, in the south.|"Allí" is rarely used in everyday Argentine speech.|ah-SHAH|ask
+capaz|maybe;perhaps||a|Capaz llueve mañana.|Maybe it'll rain tomorrow.|"Quizás" elsewhere, where "capaz" mostly means "capable".|kah-PAHS|ask
+entonces|so;then||c|Entonces, ¿qué hacemos?|So, what do we do?||ehn-TOHN-sehs|ask
+la mamá|mom;mum;mother|la madre|c|Mi mamá cocina muy bien.|My mom cooks very well.||lah mah-MAH|people
+el papá|dad;father|el padre|c|Mi papá es de Rosario.|My dad is from Rosario.|The stress is on the end.|ehl pah-PAH|people
+el hermano|brother||c|Mi hermano vive en España.|My brother lives in Spain.||ehl ehr-MAH-noh|people
+la hermana|sister||c|Mi hermana es más chica.|My sister is younger.||lah ehr-MAH-nah|people
+el hijo|son||c|Su hijo tiene cinco años.|Their son is five.||ehl EE-hoh|people
+la hija|daughter||c|Mi hija va al jardín.|My daughter goes to kindergarten.||lah EE-hah|people
+el abuelo|grandfather;grandpa||c|El abuelo ceba el mate.|Grandpa serves the mate.||ehl ah-BWEH-loh|people
+la abuela|grandmother;grandma||c|La abuela hace ñoquis los 29.|Grandma makes gnocchi on the 29th.|Eating gnocchi on the 29th of the month is an Argentine custom.|lah ah-BWEH-lah|people
+el tío|uncle||c|Mi tío hace el asado.|My uncle makes the barbecue.||ehl TEE-oh|people
+la tía|aunt||c|La tía trajo una torta.|My aunt brought a cake.||lah TEE-ah|people
+el primo|cousin|la prima|c|Tengo muchos primos.|I have a lot of cousins.||ehl PREE-moh|people
+el sobrino|nephew||c|Mi sobrino juega al fútbol.|My nephew plays soccer.|"La sobrina" is a niece.|ehl soh-BREE-noh|people
+el marido|husband||c|Mi marido trabaja de noche.|My husband works at night.||ehl mah-REE-doh|people
+la mujer|woman;wife||c|Esa mujer es mi jefa.|That woman is my boss.||lah moo-HEHR|people
+el hombre|man||c|Es un hombre muy amable.|He's a very kind man.||ehl OHM-breh|people
+el novio|boyfriend;groom||c|Vino con el novio.|She came with her boyfriend.||ehl NOH-byoh|people
+la novia|girlfriend;bride||c|Mi novia es de Salta.|My girlfriend is from Salta.||lah NOH-byah|people
+el nene|little boy;little kid;child|la nena|a|El nene está durmiendo.|The little boy is sleeping.|"Nena" for a girl. "Niño" sounds formal in Argentina.|ehl NEH-neh|people
+la chica|girl;young woman||c|La chica del kiosco es muy simpática.|The girl at the kiosk is really nice.||lah CHEE-kah|people
+la gente|people||c|Había mucha gente.|There were a lot of people.|Singular in Spanish: "la gente es".|lah HEHN-teh|people
+el vecino|neighbor;neighbour|la vecina|c|El vecino pone música fuerte.|The neighbor plays loud music.||ehl beh-SEE-noh|people
+el compañero|classmate;coworker;partner|la compañera|c|Es un compañero de trabajo.|He's a coworker.||ehl kohm-pah-NYEH-roh|people
+el cumpleaños|birthday|el cumple|c|Mañana es mi cumpleaños.|Tomorrow is my birthday.|Usually shortened to "el cumple".|ehl koom-pleh-AH-nyohs|people
+el pan|bread||c|Comprá pan, por favor.|Buy some bread, please.||ehl pahn|food
+la leche|milk||c|No queda leche.|There's no milk left.||lah LEH-cheh|food
+el azúcar|sugar||c|Sin azúcar, por favor.|No sugar, please.||ehl ah-SOO-kahr|food
+el queso|cheese||c|Una empanada de jamón y queso.|A ham and cheese empanada.||ehl KEH-soh|food
+el jamón|ham||c|Un sándwich de jamón crudo.|A cured ham sandwich.|"Jamón crudo" is cured ham, "jamón cocido" is cooked ham.|ehl hah-MOHN|food
+la carne|meat;beef||c|La carne está a punto.|The meat is medium.|In Argentina "carne" on its own usually means beef.|lah KAHR-neh|food
+el pollo|chicken||c|Pollo al horno con papas.|Roast chicken with potatoes.||ehl POH-shoh|food
+el pescado|fish (as food)||c|Los viernes comemos pescado.|On Fridays we eat fish.|A live fish is "un pez".|ehl pehs-KAH-doh|food
+el huevo|egg||c|Dos huevos fritos.|Two fried eggs.||ehl WEH-boh|food
+el arroz|rice||c|Arroz con pollo.|Chicken and rice.||ehl ah-RROHS|food
+los fideos|pasta;noodles||a|Hoy hay fideos con tuco.|Today there's pasta with tomato sauce.|"Tuco" is Argentine tomato sauce.|lohs fee-DEH-ohs|food
+las papas|potatoes||c|Milanesa con papas fritas.|Breaded cutlet with fries.|"Patatas" in Spain.|lahs PAH-pahs|food
+la batata|sweet potato||a|Puré de batata.|Mashed sweet potato.||lah bah-TAH-tah|food
+la ensalada|salad||c|Una ensalada mixta.|A mixed salad.|"Mixta" is lettuce, tomato and onion.|lah ehn-sah-LAH-dah|food
+la cebolla|onion||c|No me gusta la cebolla cruda.|I don't like raw onion.||lah seh-BOH-shah|food
+el ajo|garlic||c|Le puse mucho ajo.|I put a lot of garlic in it.||ehl AH-hoh|food
+la zanahoria|carrot||c|Torta de zanahoria.|Carrot cake.||lah sah-nah-OH-ryah|food
+el morrón|bell pepper;red pepper||a|Morrones asados con aceite.|Roasted peppers with oil.|"Pimiento" in Spain.|ehl moh-RROHN|food
+las arvejas|peas||a|Arroz con arvejas.|Rice with peas.|"Guisantes" in Spain.|lahs ahr-BEH-hahs|food
+los porotos|beans||a|Un guiso de porotos.|A bean stew.|"Frijoles" in Mexico.|lohs poh-ROH-tohs|food
+la manzana|apple;city block (area)||c|Una manzana verde.|A green apple.||lah mahn-SAH-nah|food
+la naranja|orange||c|Jugo de naranja.|Orange juice.||lah nah-RAHN-hah|food
+el durazno|peach||a|Duraznos con crema.|Peaches with cream.|"Melocotón" in Spain.|ehl doo-RAHS-noh|food
+el jugo|juice||a|Un jugo de naranja natural.|A fresh orange juice.|"Zumo" in Spain.|ehl HOO-goh|food
+la gaseosa|soda;soft drink;pop||a|¿Querés gaseosa o agua?|Do you want soda or water?||lah gah-seh-OH-sah|food
+el vino|wine||c|Un vino tinto de Mendoza.|A red wine from Mendoza.||ehl BEE-noh|food
+el helado|ice cream||c|Un cuarto de helado.|A quarter kilo of ice cream.|Argentines buy ice cream by weight.|ehl eh-LAH-doh|food
+el dulce de leche|dulce de leche;caramel spread;milk caramel||a|Panqueques con dulce de leche.|Pancakes with dulce de leche.||ehl DOOL-seh deh LEH-cheh|food
+el alfajor|alfajor;filled cookie sandwich||a|Te traje alfajores de Mar del Plata.|I brought you alfajores from Mar del Plata.|Two soft cookies filled with dulce de leche.|ehl ahl-fah-HOHR|food
+la milanesa|breaded cutlet;schnitzel|la mila|a|Milanesa a la napolitana.|Breaded cutlet with ham, cheese and tomato.|Often shortened to "mila".|lah mee-lah-NEH-sah|food
+la torta|cake||a|Una torta de chocolate.|A chocolate cake.|In Mexico a "torta" is a sandwich.|lah TOHR-tah|food
+la galletita|cookie;cracker;biscuit||a|Un paquete de galletitas.|A packet of cookies.|"Galleta" elsewhere.|lah gah-sheh-TEE-tah|food
+el desayuno|breakfast||c|El desayuno está incluido.|Breakfast is included.||ehl deh-sah-SHOO-noh|food
+el almuerzo|lunch||c|Tengo un almuerzo de trabajo.|I have a work lunch.||ehl ahl-MWEHR-soh|food
+la cena|dinner;supper||c|La cena es a las nueve y media.|Dinner is at nine thirty.|Argentines usually eat dinner after nine.|lah SEH-nah|food
+la merienda|afternoon snack;afternoon tea||a|Mate y tostadas para la merienda.|Mate and toast for the afternoon snack.|A real meal here, around five or six.|lah meh-RYEHN-dah|food
+rico|tasty;delicious;rich|rica|c|¡Qué rico está esto!|This is so tasty!||RREE-koh|food
+la cocina|kitchen;stove||c|Están en la cocina.|They're in the kitchen.||lah koh-SEE-nah|home
+el baño|bathroom;toilet||c|¿Puedo pasar al baño?|May I use the bathroom?||ehl BAH-nyoh|home
+la pieza|bedroom;room||a|Mi pieza da a la calle.|My bedroom faces the street.|"Dormitorio" or "habitación" are also used.|lah PYEH-sah|home
+la cama|bed||c|Tendé la cama.|Make the bed.||lah KAH-mah|home
+la mesa|table||c|Poné la mesa.|Set the table.||lah MEH-sah|home
+la silla|chair||c|Falta una silla.|We're one chair short.||lah SEE-shah|home
+el sillón|armchair;couch;sofa||a|Me quedé dormido en el sillón.|I fell asleep on the couch.||ehl see-SHOHN|home
+la puerta|door||c|Cerrá la puerta.|Close the door.||lah PWEHR-tah|home
+la ventana|window||c|Abrí la ventana, hace calor.|Open the window, it's hot.||lah behn-TAH-nah|home
+la llave|key||c|Me olvidé las llaves.|I forgot my keys.||lah SHAH-beh|home
+la luz|light;electricity||c|Se cortó la luz.|The power went out.|"Luz" also means the electricity supply.|lah loos|home
+el piso|floor||c|El piso está mojado.|The floor is wet.|Also the level of a building. In Spain it means "apartment".|ehl PEE-soh|home
+el techo|roof;ceiling||c|El gato está en el techo.|The cat is on the roof.||ehl TEH-choh|home
+la pared|wall||c|Pintamos la pared de blanco.|We painted the wall white.||lah pah-REHD|home
+la escalera|stairs;ladder;staircase||c|Subí por la escalera.|Go up the stairs.||lah ehs-kah-LEH-rah|home
+el ascensor|elevator;lift||c|El ascensor no anda.|The elevator isn't working.|"Elevador" in Mexico.|ehl ahs-sehn-SOHR|home
+la parrilla|grill;steakhouse||a|Prendé la parrilla.|Light the grill.|Both the grill and a restaurant that uses one.|lah pah-RREE-shah|home
+la ducha|shower||c|Me doy una ducha y salgo.|I'll have a shower and head out.||lah DOO-chah|home
+el espejo|mirror||c|Mirate en el espejo.|Look at yourself in the mirror.||ehl ehs-PEH-hoh|home
+la toalla|towel||c|¿Hay una toalla limpia?|Is there a clean towel?||lah toh-AH-shah|home
+el jabón|soap||c|Lavate las manos con jabón.|Wash your hands with soap.||ehl hah-BOHN|home
+la frazada|blanket||a|Hace frío, traé otra frazada.|It's cold, bring another blanket.|"Manta" in Spain.|lah frah-SAH-dah|home
+la almohada|pillow||c|Esta almohada es muy dura.|This pillow is very hard.||lah ahl-moh-AH-dah|home
+el placard|closet;wardrobe||a|Guardá la ropa en el placard.|Put the clothes away in the closet.|From French. "Armario" elsewhere.|ehl plah-KAHR|home
+el plato|plate;dish||c|¿Quién lava los platos?|Who's washing the dishes?||ehl PLAH-toh|home
+el vaso|glass (for drinking)||c|Un vaso de soda.|A glass of soda water.||ehl BAH-soh|home
+la taza|cup;mug||c|Una taza de té.|A cup of tea.||lah TAH-sah|home
+el tenedor|fork||c|Me falta un tenedor.|I'm missing a fork.||ehl teh-neh-DOHR|home
+la cuchara|spoon||c|Una cuchara de azúcar.|A spoonful of sugar.||lah koo-CHAH-rah|home
+el cuchillo|knife||c|Este cuchillo no corta.|This knife doesn't cut.||ehl koo-CHEE-shoh|home
+la pava|kettle||a|Poné la pava para el mate.|Put the kettle on for mate.|"Tetera" elsewhere. Mate water should not boil.|lah PAH-bah|home
+la basura|trash;garbage;rubbish||c|Sacá la basura.|Take out the trash.||lah bah-SOO-rah|home
+el alquiler|rent||c|El alquiler subió de nuevo.|The rent went up again.||ehl ahl-kee-LEHR|home
+la ciudad|city||c|Es una ciudad enorme.|It's a huge city.||lah syoo-DAHD|city
+el barrio|neighborhood;neighbourhood||c|Es un barrio tranquilo.|It's a quiet neighborhood.||ehl BAH-rryoh|city
+la esquina|corner;street corner||c|Te espero en la esquina.|I'll wait for you on the corner.||lah ehs-KEE-nah|city
+la plaza|square;park||c|Los chicos juegan en la plaza.|The kids play in the square.|A neighborhood "plaza" usually has trees and a playground.|lah PLAH-sah|city
+la ruta|highway;road;route||a|Vamos por la ruta 2 a la costa.|We take route 2 to the coast.|"Carretera" elsewhere.|lah RROO-tah|city
+el semáforo|traffic light||c|Doblá en el semáforo.|Turn at the traffic light.||ehl seh-MAH-foh-roh|city
+la parada|stop;bus stop||c|¿Dónde está la parada del 60?|Where's the stop for the 60?||lah pah-RAH-dah|city
+la estación|station;season||c|Bajate en la próxima estación.|Get off at the next station.||lah ehs-tah-SYOHN|city
+el tren|train||c|El tren sale a las ocho.|The train leaves at eight.||ehl trehn|city
+el avión|plane;airplane||c|El avión llegó tarde.|The plane arrived late.||ehl ah-BYOHN|city
+el micro|long-distance bus;coach||a|Viajamos en micro a Bariloche.|We're going to Bariloche by coach.|City buses are "colectivos", long-distance ones are "micros".|ehl MEE-kroh|city
+la bici|bike;bicycle|la bicicleta|c|Voy al trabajo en bici.|I bike to work.||lah BEE-see|city
+la nafta|gas;gasoline;petrol||a|Hay que cargar nafta.|We need to get gas.|"Gasolina" elsewhere.|lah NAHF-tah|city
+el pasaje|ticket (for travel);fare||a|Ya saqué los pasajes.|I already bought the tickets.|"Billete" in Spain.|ehl pah-SAH-heh|city
+el viaje|trip;journey||c|¡Buen viaje!|Have a good trip!||ehl BYAH-heh|city
+derecho|straight ahead;straight||c|Seguí derecho dos cuadras.|Go straight for two blocks.|Easy to mix up with "derecha", which means "right".|deh-REH-choh|city
+a la derecha|to the right;on the right||c|Está a la derecha del banco.|It's to the right of the bank.||ah lah deh-REH-chah|city
+a la izquierda|to the left;on the left||c|Doblá a la izquierda.|Turn left.||ah lah ees-KYEHR-dah|city
+cerca|near;close;nearby||c|¿Queda cerca?|Is it close?||SEHR-kah|city
+lejos|far;far away||c|Queda lejos de acá.|It's far from here.||LEH-hohs|city
+el banco|bank;bench||c|El banco cierra a las tres.|The bank closes at three.||ehl BAHN-koh|city
+la farmacia|pharmacy;drugstore;chemist||c|¿Hay una farmacia de turno?|Is there a late-night pharmacy?|"De turno" is the one on duty after hours.|lah fahr-MAH-syah|city
+el kiosco|kiosk;corner shop;candy store||a|Comprá alfajores en el kiosco.|Buy alfajores at the kiosk.|Sells sweets, drinks and phone credit.|ehl KYOHS-koh|city
+el edificio|building||c|Vivo en el edificio de la esquina.|I live in the building on the corner.||ehl eh-dee-FEE-syoh|city
+la ropa|clothes;clothing||c|Tengo que lavar ropa.|I have to wash clothes.||lah RROH-pah|clothes
+el pantalón|pants;trousers||c|Este pantalón me queda chico.|These pants are too small for me.||ehl pahn-tah-LOHN|clothes
+la camisa|shirt||c|Una camisa blanca.|A white shirt.||lah kah-MEE-sah|clothes
+el vestido|dress||c|Me encanta ese vestido.|I love that dress.||ehl behs-TEE-doh|clothes
+el pulóver|sweater;jumper;pullover||a|Ponete un pulóver.|Put on a sweater.|From English "pullover".|ehl poo-LOH-behr|clothes
+el buzo|sweatshirt;hoodie||a|Mi hermano me prestó un buzo.|My brother lent me a sweatshirt.|Elsewhere "buzo" means "diver".|ehl BOO-soh|clothes
+las medias|socks;stockings||a|Un par de medias.|A pair of socks.|"Calcetines" elsewhere.|lahs MEH-dyahs|clothes
+los zapatos|shoes||c|Estos zapatos me lastiman.|These shoes hurt me.||lohs sah-PAH-tohs|clothes
+las ojotas|flip-flops;flip flops;sandals||a|Llevá ojotas a la playa.|Take flip-flops to the beach.||lahs oh-HOH-tahs|clothes
+la bombacha|women's underwear;panties||a|Un paquete de bombachas de algodón.|A pack of cotton underwear.|"Bragas" in Spain.|lah bohm-BAH-chah|clothes
+el calzoncillo|men's underwear;underpants||c|Tengo que comprar calzoncillos.|I need to buy underwear.||ehl kahl-sohn-SEE-shoh|clothes
+la malla|swimsuit;bathing suit||a|No te olvides la malla.|Don't forget your swimsuit.|"Traje de baño" elsewhere.|lah MAH-shah|clothes
+el gorro|hat;beanie;cap||c|Ponete el gorro, hace frío.|Put your hat on, it's cold.||ehl GOH-rroh|clothes
+la cartera|handbag;purse||a|Dejé la cartera en el auto.|I left my purse in the car.|In Spain "cartera" is a wallet.|lah kahr-TEH-rah|clothes
+la mochila|backpack||c|La mochila pesa mucho.|The backpack is really heavy.||lah moh-CHEE-lah|clothes
+el paraguas|umbrella||c|Llevate el paraguas.|Take the umbrella.||ehl pah-RAH-gwahs|clothes
+la cabeza|head||c|Me duele la cabeza.|My head hurts.||lah kah-BEH-sah|body
+el pelo|hair||c|Me corté el pelo.|I got my hair cut.||ehl PEH-loh|body
+la cara|face||c|Lavate la cara.|Wash your face.||lah KAH-rah|body
+el ojo|eye||c|Tiene ojos verdes.|She has green eyes.||ehl OH-hoh|body
+la oreja|ear||c|Me duele la oreja.|My ear hurts.||lah oh-REH-hah|body
+la boca|mouth||c|Abrí la boca.|Open your mouth.||lah BOH-kah|body
+el diente|tooth||c|Lavate los dientes.|Brush your teeth.||ehl DYEHN-teh|body
+la espalda|back (body)||c|Me duele la espalda.|My back hurts.||lah ehs-PAHL-dah|body
+el brazo|arm||c|Se rompió el brazo.|He broke his arm.||ehl BRAH-soh|body
+la mano|hand||c|Dame la mano.|Give me your hand.|Ends in "o" but is feminine.|lah MAH-noh|body
+el dedo|finger;toe||c|Me corté un dedo.|I cut my finger.||ehl DEH-doh|body
+la pierna|leg||c|Me tiemblan las piernas.|My legs are shaking.||lah PYEHR-nah|body
+el pie|foot||c|Fuimos a pie.|We went on foot.||ehl pyeh|body
+la panza|belly;tummy;stomach||a|Me duele la panza.|My stomach hurts.|The everyday word. "Estómago" is more medical.|lah PAHN-sah|body
+el corazón|heart||c|Tiene un gran corazón.|She has a big heart.||ehl koh-rah-SOHN|body
+el médico|doctor|la médica|c|Tengo turno con el médico.|I have a doctor's appointment.||ehl MEH-dee-koh|body
+el turno|appointment;turn||a|Quiero sacar un turno.|I'd like to make an appointment.|"Cita" elsewhere.|ehl TOOR-noh|body
+enfermo|sick;ill|enferma|c|Mi hijo está enfermo.|My son is sick.||ehn-FEHR-moh|body
+el dolor|pain;ache||c|Tengo dolor de garganta.|I have a sore throat.||ehl doh-LOHR|body
+la fiebre|fever||c|Tiene fiebre desde ayer.|He's had a fever since yesterday.||lah FYEH-breh|body
+el remedio|medicine;remedy||a|Tomá el remedio con comida.|Take the medicine with food.|"Medicina" or "medicamento" elsewhere.|ehl rreh-MEH-dyoh|body
+la curita|band-aid;plaster;bandaid||a|¿Tenés una curita?|Do you have a Band-Aid?|"Tirita" in Spain.|lah koo-REE-tah|body
+la gripe|flu;the flu||c|Estoy con gripe.|I have the flu.||lah GREE-peh|body
+resfriado|having a cold;with a cold;I have a cold|resfriada|c|Estoy resfriado.|I have a cold.||rrehs-FRYAH-doh|body
+cansado|tired|cansada|c|Hoy estoy muy cansado.|I'm very tired today.||kahn-SAH-doh|body
+me duele|it hurts;it hurts me||c|Me duele acá.|It hurts here.||meh DWEH-leh|body
+el día|day||c|Trabajo todo el día.|I work all day.|Ends in "a" but is masculine.|ehl DEE-ah|time
+la noche|night;evening||c|Esta noche salimos.|We're going out tonight.||lah NOH-cheh|time
+la tarde|afternoon;evening||c|Nos vemos a la tarde.|See you in the afternoon.||lah TAHR-deh|time
+la semana|week||c|La semana que viene.|Next week.||lah seh-MAH-nah|time
+el mes|month||c|Me voy a fin de mes.|I'm leaving at the end of the month.||ehl mehs|time
+el año|year||c|¡Feliz año nuevo!|Happy New Year!|Mind the "ñ": "ano" means "anus".|ehl AH-nyoh|time
+la hora|hour;time (on the clock)||c|¿Qué hora es?|What time is it?||lah OH-rah|time
+el rato|a while;while;bit (of time)||c|Te llamo en un rato.|I'll call you in a while.||ehl RRAH-toh|time
+lunes|Monday||c|El lunes empiezo.|I start on Monday.|Days are not capitalized in Spanish.|LOO-nehs|time
+martes|Tuesday||c|El martes no puedo.|I can't on Tuesday.||MAHR-tehs|time
+miércoles|Wednesday||c|Tengo clase los miércoles.|I have class on Wednesdays.|Also a polite way to avoid the word "mierda".|MYEHR-koh-lehs|time
+jueves|Thursday||c|El jueves es feriado.|Thursday is a public holiday.||HWEH-behs|time
+viernes|Friday||c|¡Por fin es viernes!|Friday at last!||BYEHR-nehs|time
+sábado|Saturday||c|El sábado hay partido.|There's a match on Saturday.||SAH-bah-doh|time
+domingo|Sunday||c|Los domingos se come asado.|On Sundays people eat barbecue.||doh-MEEN-goh|time
+el fin de semana|weekend|el finde|c|¿Qué hacés el fin de semana?|What are you doing at the weekend?|Often shortened to "el finde".|ehl feen deh seh-MAH-nah|time
+el feriado|public holiday;holiday||a|El lunes es feriado.|Monday is a public holiday.|"Día festivo" in Spain.|ehl feh-RYAH-doh|time
+las vacaciones|vacation;holidays||c|Estoy de vacaciones.|I'm on vacation.||lahs bah-kah-SYOH-nehs|time
+temprano|early||c|Me levanto temprano.|I get up early.||tehm-PRAH-noh|time
+es tarde|it's late||c|Es tarde, me voy.|It's late, I'm off.||ehs TAHR-deh|time
+antes|before;earlier||c|Llegá antes de las ocho.|Get here before eight.||AHN-tehs|time
+después|after;later;afterwards||c|Después te cuento.|I'll tell you later.||dehs-PWEHS|time
+anoche|last night||c|Anoche no dormí nada.|I didn't sleep at all last night.||ah-NOH-cheh|time
+a veces|sometimes||c|A veces cocino yo.|Sometimes I cook.||ah BEH-sehs|time
+enseguida|right away;in a moment||c|Enseguida vuelvo.|I'll be right back.||ehn-seh-GHEE-dah|time
+al toque|right away (slang);immediately (slang)||s|Te contesto al toque.|I'll answer you right away.||ahl TOH-keh|time
+el precio|price||c|¿Qué precio tiene?|What's the price?||ehl PREH-syoh|shop
+barato|cheap;inexpensive|barata|c|Acá es más barato.|It's cheaper here.||bah-RAH-toh|shop
+caro|expensive|cara|c|Está carísimo.|It's super expensive.||KAH-roh|shop
+gratis|free (no cost);for free||c|La entrada es gratis.|Entry is free.||GRAH-tees|shop
+comprar|to buy||c|Tengo que comprar pan.|I have to buy bread.||kohm-PRAHR|shop
+vender|to sell||c|Vendo mi bici.|I'm selling my bike.||behn-DEHR|shop
+pagar|to pay||c|¿Puedo pagar con tarjeta?|Can I pay by card?||pah-GAHR|shop
+la tarjeta|card||c|¿Aceptan tarjeta?|Do you take cards?||lah tahr-HEH-tah|shop
+en efectivo|in cash;cash payment||c|En efectivo hay descuento.|There's a discount for cash.|Cash discounts are common in Argentina.|ehn eh-fehk-TEE-boh|shop
+el vuelto|change (money back)||a|Quedate con el vuelto.|Keep the change.|"Cambio" elsewhere.|ehl BWEHL-toh|shop
+la cuenta|bill;check;account||c|La cuenta, por favor.|The check, please.||lah KWEHN-tah|shop
+la propina|tip (money)||c|Dejá una propina.|Leave a tip.||lah proh-PEE-nah|shop
+la verdulería|greengrocer;vegetable shop;fruit and vegetable store||a|La verdulería de la esquina es buena.|The greengrocer on the corner is good.||lah behr-doo-leh-REE-ah|shop
+la panadería|bakery||c|Compré facturas en la panadería.|I bought pastries at the bakery.||lah pah-nah-deh-REE-ah|shop
+el negocio|store;shop;business||a|El negocio abre a las diez.|The store opens at ten.|"Tienda" elsewhere.|ehl neh-GOH-syoh|shop
+ser|to be (what something is)||c|Quiero ser médica.|I want to be a doctor.|For identity and lasting qualities.|sehr|verbs
+estar|to be (how or where something is)||c|Voy a estar en casa.|I'll be at home.|For places, moods and temporary states.|ehs-TAHR|verbs
+tener|to have||c|Hay que tener paciencia.|You have to have patience.||teh-NEHR|verbs
+querer|to want;to love||c|Te voy a querer siempre.|I'll always love you.||keh-REHR|verbs
+poder|to be able to;can||c|No voy a poder ir.|I won't be able to go.||poh-DEHR|verbs
+hacer|to do;to make||c|¿Qué vas a hacer?|What are you going to do?||ah-SEHR|verbs
+ir|to go||c|Quiero ir al sur.|I want to go to the south.||eer|verbs
+venir|to come||c|¿Vas a venir?|Are you going to come?||beh-NEER|verbs
+decir|to say;to tell||c|No sé qué decir.|I don't know what to say.||deh-SEER|verbs
+ver|to see;to watch||c|Vamos a ver una película.|We're going to watch a movie.||behr|verbs
+dar|to give||c|Te quiero dar algo.|I want to give you something.||dahr|verbs
+poner|to put||c|¿Dónde lo puedo poner?|Where can I put it?||poh-NEHR|verbs
+sacar|to take out;to get out||c|Voy a sacar al perro.|I'm going to take the dog out.||sah-KAHR|verbs
+traer|to bring||c|¿Podés traer hielo?|Can you bring ice?||trah-EHR|verbs
+llevar|to take (somewhere);to carry||c|¿Te puedo llevar?|Can I give you a ride?||sheh-BAHR|verbs
+buscar|to look for;to pick up||c|Te paso a buscar a las ocho.|I'll pick you up at eight.||boos-KAHR|verbs
+encontrar|to find||c|No puedo encontrar las llaves.|I can't find the keys.||ehn-kohn-TRAHR|verbs
+perder|to lose;to miss||c|No quiero perder el tren.|I don't want to miss the train.||pehr-DEHR|verbs
+llegar|to arrive;to get there||c|Vamos a llegar tarde.|We're going to arrive late.||sheh-GAHR|verbs
+volver|to come back;to return;to go back||c|Quiero volver a Buenos Aires.|I want to go back to Buenos Aires.||bohl-BEHR|verbs
+quedarse|to stay||c|¿Te querés quedar a comer?|Do you want to stay and eat?||keh-DAHR-seh|verbs
+irse|to leave;to go away||c|Me tengo que ir.|I have to go.||EER-seh|verbs
+esperar|to wait;to hope||c|¿Podés esperar un segundo?|Can you wait a second?||ehs-peh-RAHR|verbs
+llamar|to call||c|Te voy a llamar mañana.|I'm going to call you tomorrow.||shah-MAHR|verbs
+escuchar|to listen;to hear;to listen to||c|Me gusta escuchar tango.|I like listening to tango.|Argentines often use it where others say "oír".|ehs-koo-CHAHR|verbs
+leer|to read||c|Me gusta leer en la cama.|I like reading in bed.||leh-EHR|verbs
+escribir|to write||c|Te voy a escribir.|I'm going to write to you.||ehs-kree-BEER|verbs
+preguntar|to ask (a question)||c|¿Te puedo preguntar algo?|Can I ask you something?||preh-goon-TAHR|verbs
+pedir|to ask for;to order||c|¿Pedimos una pizza?|Shall we order a pizza?||peh-DEER|verbs
+pensar|to think||c|Lo tengo que pensar.|I have to think about it.||pehn-SAHR|verbs
+acordarse|to remember|recordar|a|¿Te acordás de mí?|Do you remember me?|More common in speech than "recordar".|ah-kohr-DAHR-seh|verbs
+olvidarse|to forget|olvidar|c|No te olvides de llamar.|Don't forget to call.||ohl-bee-DAHR-seh|verbs
+dormir|to sleep||c|No puedo dormir.|I can't sleep.||dohr-MEER|verbs
+levantarse|to get up||c|Mañana me levanto a las seis.|I'm getting up at six tomorrow.||leh-bahn-TAHR-seh|verbs
+bañarse|to have a shower;to bathe;to take a shower||a|Me baño y salgo.|I'll shower and head out.|In Argentina this usually means a shower.|bah-NYAHR-seh|verbs
+cocinar|to cook||c|¿Quién va a cocinar?|Who's going to cook?||koh-see-NAHR|verbs
+limpiar|to clean||c|Hay que limpiar la cocina.|The kitchen needs cleaning.||leem-PYAHR|verbs
+abrir|to open||c|¿Me ayudás a abrir esto?|Can you help me open this?||ah-BREER|verbs
+cerrar|to close;to shut||c|Hay que cerrar con llave.|You have to lock it.||seh-RRAHR|verbs
+empezar|to start;to begin||c|Va a empezar a llover.|It's going to start raining.||ehm-peh-SAHR|verbs
+terminar|to finish;to end||c|Tengo que terminar esto.|I have to finish this.||tehr-mee-NAHR|verbs
+ayudar|to help||c|¿Te ayudo?|Can I help you?||ah-shoo-DAHR|verbs
+caminar|to walk||c|Me gusta caminar por el barrio.|I like walking around the neighborhood.||kah-mee-NAHR|verbs
+subir|to go up;to get on;to come up||c|¿Subís?|Are you coming up?||soo-BEER|verbs
+bajar|to go down;to get off;to come down||c|Bajo a abrirte.|I'll come down to let you in.|Useful in apartment buildings, where someone comes down to open the door.|bah-HAHR|verbs
+extrañar|to miss (someone)||a|Te extraño mucho.|I miss you a lot.|"Echar de menos" in Spain.|ehks-trah-NYAHR|verbs
+enojarse|to get angry;to get mad||a|No te enojes.|Don't get mad.|"Enfadarse" in Spain.|eh-noh-HAHR-seh|verbs
+arreglar|to fix;to repair;to sort out||c|¿Lo podés arreglar?|Can you fix it?||ah-rreh-GLAHR|verbs
+aprender|to learn||c|Quiero aprender a cocinar.|I want to learn to cook.||ah-prehn-DEHR|verbs
+bueno|good;well;okay|buena|c|Es un buen tipo.|He's a good guy.|Becomes "buen" before a masculine noun.|BWEH-noh|desc
+malo|bad|mala|c|No es malo, es tímido.|He's not bad, he's shy.||MAH-loh|desc
+grande|big;large||c|Una casa grande.|A big house.||GRAHN-deh|desc
+chico|small;little|chica|a|Me queda chico.|It's too small for me.|Preferred over "pequeño" in Argentina.|CHEE-koh|desc
+nuevo|new|nueva|c|¿Es nueva esa campera?|Is that jacket new?||NWEH-boh|desc
+viejo|old|vieja|c|Un auto viejo.|An old car.||BYEH-hoh|desc
+joven|young||c|Es muy joven.|She's very young.||HOH-behn|desc
+alto|tall;high|alta|c|Mi hermano es más alto.|My brother is taller.||AHL-toh|desc
+bajo|short (height);low|baja|c|Hablá más bajo.|Speak more quietly.||BAH-hoh|desc
+flaco|thin;skinny|flaca|a|Estás más flaco.|You're thinner.|"Delgado" elsewhere. "Flaco" is also a casual way to address a man.|FLAH-koh|desc
+largo|long|larga|c|Fue un día largo.|It was a long day.|A false friend: it does not mean "large".|LAHR-goh|desc
+corto|short (length)|corta|c|El pelo corto te queda bien.|Short hair suits you.||KOHR-toh|desc
+lleno|full|llena|c|El subte está lleno.|The subway is full.||SHEH-noh|desc
+vacío|empty|vacía|c|La heladera está vacía.|The fridge is empty.|"Vacío" is also a popular barbecue cut.|bah-SEE-oh|desc
+caliente|hot (to the touch)||c|Cuidado, está caliente.|Careful, it's hot.|For things. The weather is "hace calor".|kah-LYEHN-teh|desc
+frío|cold|fría|c|El café está frío.|The coffee is cold.||FREE-oh|desc
+limpio|clean|limpia|c|La cocina está limpia.|The kitchen is clean.||LEEM-pyoh|desc
+sucio|dirty|sucia|c|Tenés las manos sucias.|Your hands are dirty.||SOO-syoh|desc
+fácil|easy||c|Es más fácil de lo que parece.|It's easier than it looks.||FAH-seel|desc
+difícil|difficult;hard||c|El examen fue difícil.|The exam was difficult.||dee-FEE-seel|desc
+rápido|fast;quick;quickly|rápida|c|Hablás muy rápido.|You speak very fast.||RRAH-pee-doh|desc
+feo|ugly;nasty|fea|c|¡Qué día feo!|What a nasty day!||FEH-oh|desc
+contento|happy;pleased|contenta|c|Estoy muy contento.|I'm very happy.||kohn-TEHN-toh|desc
+triste|sad||c|Una canción triste.|A sad song.||TREES-teh|desc
+aburrido|boring;bored|aburrida|c|La película es aburrida.|The movie is boring.|"Es aburrido" is boring, "está aburrido" is bored.|ah-boo-RREE-doh|desc
+divertido|fun;funny|divertida|c|Fue muy divertido.|It was great fun.||dee-behr-TEE-doh|desc
+raro|strange;weird;odd|rara|c|¡Qué raro!|How strange!||RRAH-roh|desc
+mejor|better;best||c|Mejor vamos mañana.|We'd better go tomorrow.||meh-HOHR|desc
+peor|worse;worst||c|Ayer fue peor.|Yesterday was worse.||peh-OHR|desc
+igual|the same;same;anyway||c|Igual voy a ir.|I'm going anyway.|Argentines often use it to mean "anyway".|ee-GWAHL|desc
+rojo|red|roja|c|El semáforo está en rojo.|The light is red.|Red wine is "vino tinto".|RROH-hoh|desc
+azul|blue||c|Un pantalón azul.|Blue pants.||ah-SOOL|desc
+celeste|light blue;sky blue||a|La camiseta celeste y blanca.|The light blue and white jersey.|The color of the Argentine flag, treated as separate from "azul".|seh-LEHS-teh|desc
+blanco|white|blanca|c|Vino blanco bien frío.|White wine, nice and cold.||BLAHN-koh|desc
+negro|black|negra|c|Un gato negro.|A black cat.||NEH-groh|desc
+verde|green||c|El mate es verde.|Mate is green.||BEHR-deh|desc
+la oficina|office||c|Hoy no voy a la oficina.|I'm not going to the office today.||lah oh-fee-SEE-nah|work
+el jefe|boss|la jefa|c|Mi jefe está de viaje.|My boss is away.||ehl HEH-feh|work
+la reunión|meeting||c|Tengo una reunión a las diez.|I have a meeting at ten.||lah rreh-oo-NYOHN|work
+el sueldo|salary;pay;wages||c|Cobro el sueldo el cinco.|I get paid on the fifth.||ehl SWEHL-doh|work
+la escuela|school|el colegio|c|La escuela empieza en marzo.|School starts in March.|The Argentine school year runs from March to December.|lah ehs-KWEH-lah|work
+la facultad|college;university;faculty|la facu|a|Estudio en la facultad de Derecho.|I study at the law school.|Usually shortened to "la facu".|lah fah-kool-TAHD|work
+el profesor|teacher;professor|la profesora|c|El profesor explica bien.|The teacher explains well.|Students say "profe".|ehl proh-feh-SOHR|work
+estudiar|to study||c|Tengo que estudiar para el parcial.|I have to study for the midterm.||ehs-too-DYAHR|work
+el libro|book||c|¿Me prestás ese libro?|Can you lend me that book?||ehl LEE-broh|work
+la palabra|word||c|No conozco esa palabra.|I don't know that word.||lah pah-LAH-brah|work
+la contraseña|password||c|¿Cuál es la contraseña del wifi?|What's the wifi password?|People also say "la clave".|lah kohn-trah-SEH-nyah|work
+cargar|to charge;to load||c|Tengo que cargar el celular.|I have to charge my phone.||kahr-GAHR|work
+mandar|to send||c|¿Me podés mandar la foto?|Can you send me the photo?||mahn-DAHR|work
+el dueño|owner|la dueña|c|El dueño del bar es mi amigo.|The owner of the bar is my friend.||ehl DWEH-nyoh|work
+el sol|sun||c|Hay sol.|It's sunny.|The sun on the Argentine flag is the "Sol de Mayo".|ehl sohl|out
+la lluvia|rain||c|Me encanta la lluvia.|I love the rain.||lah SHOO-byah|out
+llover|to rain||c|Va a llover toda la semana.|It's going to rain all week.||shoh-BEHR|out
+el viento|wind||c|Hay mucho viento.|It's very windy.||ehl BYEHN-toh|out
+el verano|summer||c|En enero es verano.|In January it's summer.|Seasons are reversed from the northern hemisphere.|ehl beh-RAH-noh|out
+el invierno|winter||c|En julio es invierno.|In July it's winter.||ehl een-BYEHR-noh|out
+la primavera|spring||c|La primavera empieza en septiembre.|Spring starts in September.||lah pree-mah-BEH-rah|out
+hace calor|it's hot (weather)||c|Hoy hace calor.|It's hot today.||AH-seh kah-LOHR|out
+hace frío|it's cold (weather)||c|Abrigate, hace frío.|Wrap up, it's cold.||AH-seh FREE-oh|out
+el árbol|tree||c|Nos sentamos abajo de un árbol.|We sat under a tree.||ehl AHR-bohl|out
+el perro|dog||c|El perro ladra mucho.|The dog barks a lot.||ehl PEH-rroh|out
+el gato|cat||c|El gato duerme todo el día.|The cat sleeps all day.||ehl GAH-toh|out
+el campo|countryside;field;farm||c|Tienen una casa en el campo.|They have a house in the countryside.||ehl KAHM-poh|out
+la playa|beach||c|Vamos a la playa en enero.|We go to the beach in January.||lah PLAH-shah|out
+el mar|sea;ocean||c|El mar está frío.|The sea is cold.||ehl mahr|out
+el río|river||c|El río es muy ancho.|The river is very wide.||ehl RREE-oh|out
+la pelota|ball||c|Pasame la pelota.|Pass me the ball.|"Jugar a la pelota" means to play soccer casually.|lah peh-LOH-tah|fun
+el partido|match;game||c|¿A qué hora es el partido?|What time is the match?||ehl pahr-TEE-doh|fun
+la cancha|soccer field;stadium;pitch||a|Vamos a la cancha el domingo.|We're going to the stadium on Sunday.|"Campo" in Spain.|lah KAHN-chah|fun
+el equipo|team||c|¿De qué equipo sos?|Which team do you support?||ehl eh-KEE-poh|fun
+el hincha|fan (sports);supporter|la hincha|a|Soy hincha de Racing.|I'm a Racing fan.||ehl EEN-chah|fun
+el arquero|goalkeeper;goalie||a|El arquero atajó el penal.|The goalkeeper saved the penalty.|"Portero" in Spain.|ehl ahr-KEH-roh|fun
+ganar|to win;to earn||c|¡Vamos a ganar!|We're going to win!||gah-NAHR|fun
+jugar|to play||c|¿Querés jugar a las cartas?|Do you want to play cards?||hoo-GAHR|fun
+la canción|song||c|Me gusta esta canción.|I like this song.||lah kahn-SYOHN|fun
+bailar|to dance||c|¿Sabés bailar tango?|Can you dance tango?||bigh-LAHR|fun
+el boliche|nightclub;club||a|El boliche abre a las dos.|The club opens at two.|Argentine nights start very late.|ehl boh-LEE-cheh|fun
+la fiesta|party||c|La fiesta empieza a las once.|The party starts at eleven.||lah FYEHS-tah|fun
+la previa|pre-party;pregame;pre-drinks||a|La previa es en mi casa.|The pre-party is at my place.||lah PREH-byah|fun
+la película|movie;film|la peli|c|¿Vemos una película?|Shall we watch a movie?|Often shortened to "la peli".|lah peh-LEE-koo-lah|fun
+el recital|concert;gig||a|Fuimos a un recital de rock.|We went to a rock concert.|"Concierto" elsewhere.|ehl rreh-see-TAHL|fun
+la entrada|ticket (for an event);entrance||c|Se agotaron las entradas.|The tickets sold out.||lah ehn-TRAH-dah|fun
+la foto|photo;picture||c|¿Nos sacás una foto?|Can you take a photo of us?|In Argentina you "sacar" a photo.|lah FOH-toh|fun
+el regalo|present;gift||c|Te compré un regalo.|I bought you a present.||ehl rreh-GAH-loh|fun
+bárbaro|great;fantastic;awesome|bárbara|a|¡Bárbaro! Nos vemos a las ocho.|Great! See you at eight.||BAHR-bah-roh|slang
+genial|brilliant;great idea||c|¡Genial, gracias!|Brilliant, thanks!||heh-NYAHL|slang
+de una|for sure (slang);absolutely (slang)||s|—¿Venís? —De una.|"Are you coming?" "For sure."||deh OO-nah|slang
+ponele|let's say;kind of (slang)||s|Llego a las ocho, ponele.|I'll arrive at eight, let's say.||poh-NEH-leh|slang
+tal cual|exactly;exactly right||a|—Está carísimo todo. —Tal cual.|"Everything is so expensive." "Exactly."||tahl kwahl|slang
+ojo con|watch out for;careful with||a|Ojo con el escalón.|Watch out for the step.||OH-hoh kohn|slang
+qué bajón|what a bummer (slang);how depressing (slang)||s|Se suspendió, qué bajón.|It got called off, what a bummer.||keh bah-HOHN|slang
+joya|perfect (slang);great (slang)||s|Joya, gracias.|Perfect, thanks.||HOH-shah|slang
+el garrón|bad luck (slang);drag (slang);pain (slang)||s|Perdí el vuelo, un garrón.|I missed my flight, what a drag.||ehl gah-RROHN|slang
+trucho|fake (slang);knockoff (slang)|trucha|s|Esas zapatillas son truchas.|Those sneakers are fake.||TROO-choh|slang
+el chamuyo|sweet talk (slang);smooth talk (slang)||s|No le creas, es puro chamuyo.|Don't believe him, it's all sweet talk.||ehl chah-MOO-shoh|slang
+morfar|to eat (slang)||s|¿Vamos a morfar?|Shall we go eat?||mohr-FAHR|slang
+el morfi|food (slang);grub (slang)||s|¿Hay algo de morfi?|Is there any food?||ehl MOHR-fee|slang
+piola|cool (slang, for a person or place);laid-back||s|Es un lugar muy piola.|It's a really cool place.||PYOH-lah|slang
+el chabón|guy (slang);dude (slang)|la chabona|s|Ese chabón está loco.|That guy is crazy.||ehl chah-BOHN|slang
+pilas|energy (slang);batteries||s|Ponete las pilas.|Get your act together.|Literally "put your batteries in".|PEE-lahs|slang
+rayado|crazy (slang);nuts (slang)|rayada|s|Mi vecino está rayado.|My neighbor is nuts.||rrah-SHAH-doh|slang
